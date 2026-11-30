@@ -3,17 +3,12 @@
  "version": 1,
  "pinned": [],
  "order": {
-  "Open strings.abc": -3,
-  "Test.abc": -1
+  "Open strings.abc": -3
  },
  "times": {
   "Open strings.abc": [
    1796006815,
    1796007470
-  ],
-  "Test.abc": [
-   1796004175,
-   1796007971
   ]
  }
 }
