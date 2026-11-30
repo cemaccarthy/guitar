@@ -4,15 +4,10 @@ M:4/4
 L:1/8
 Q:1/4=100
 %%stretchlast true
-%%tuning E2 A2 D3 G3 B3 E4
-%%measures 2
+%%tuning C#2 G#2 C#3 F#3 A#3 D#4
+%%measures 6
 C:Me
 %%swing on
-%%score (1 2)
-V:1 stem=up
-V:2 stem=down
 K:C
-[V:1] cc gg aa g2 | ff ee dd c2 | gg ff ee d2 |
-[V:2] x x7 | x8 | x8 |
-[V:1] gg ff ee d2 | cc gg aa g2 | ff ee dd c2 |]
-[V:2] x8 | x8 | x8 |]
+cc gg aa g2 | ff ee dd c2 | gg ff ee d2 |
+gg ff ee d2 | cc gg aa g2 | ff ee dd c2 |]
