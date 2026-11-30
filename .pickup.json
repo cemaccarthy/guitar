@@ -3,7 +3,8 @@
  "version": 1,
  "pinned": [],
  "order": {
-  "Daisy Bell.abc": -8,
+  "Daisy Bell (conflict).abc": -8,
+  "Daisy Bell.abc": -7.5,
   "Open strings.abc": -3,
   "Row, Row, Row Your Boat.abc": -7,
   "Test.abc": -4,
@@ -12,9 +13,13 @@
   "Ugly Beauty.abc": -6
  },
  "times": {
-  "Daisy Bell.abc": [
+  "Daisy Bell (conflict).abc": [
    1796025931,
-   1796032778
+   1796032864
+  ],
+  "Daisy Bell.abc": [
+   1796032846,
+   1796032846
   ],
   "Open strings.abc": [
    1796006815,
