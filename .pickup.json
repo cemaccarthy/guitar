@@ -10,7 +10,8 @@
   "Test.abc": -4,
   "Test2 2 (conflict).abc": -9,
   "Test2.abc": -5,
-  "Ugly Beauty.abc": -6
+  "Ugly Beauty.abc": -6,
+  "test3.abc": -11
  },
  "times": {
   "Bah, Bah, Black Sheep!.abc": [
@@ -44,6 +45,10 @@
   "Ugly Beauty.abc": [
    1796023820,
    1796051738
+  ],
+  "test3.abc": [
+   1796067375,
+   1796067385
   ]
  }
 }
