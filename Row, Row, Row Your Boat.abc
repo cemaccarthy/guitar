@@ -7,5 +7,7 @@ Q:1/4=60
 %%tuning E2 A2 D3 G3 B3 E4
 C:Traditional
 C:arr. Christopher MacCarthy
+%%measures 5
 K:Bb
-!p!!tenuto!B!tenuto!B (B3/4c/4d) & !pv2! B,[Df] F,[Df] | (!<(!d3/4c/4d3/4e/4) !<)!!tenuto!f2 & !pv2! B,[Df] F,[Df] | (3:2:3!f!b/2b/2b/2 (3:2:3!>(!f/2f/2f/2 (3:2:3d/2d/2d/2 (3:2:3!>)!B/2B/2B/2 & !pv2! G,[DGb] A,[Dg] | (!p!f3/4e/4d3/4c/4) !tenuto!B2 & !pv2! B,[Df] F,[Df] :|
+!p!!tenuto!B!tenuto!B (B3/4c/4d) & !pv2! B,[Df] F,[Df] | (!<(!d3/4c/4d3/4e/4) !<)!!tenuto!f2 & !pv2! B,[Df] F,[Df] | (3:2:3!f!b/2b/2b/2 (3:2:3!>(!f/2f/2f/2 (3:2:3d/2d/2d/2 (3:2:3!>)!B/2B/2B/2 & !pv2! G,[DGb] A,[Dg] |
+(!p!f3/4e/4d3/4c/4) !tenuto!B2 & !pv2! B,[Df] F,[Df] | x4 |
