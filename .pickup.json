@@ -7,7 +7,8 @@
   "Open strings.abc": -3,
   "Row, Row, Row Your Boat.abc": -7,
   "Test.abc": -4,
-  "Test2 2.abc": -9,
+  "Test2 2 (conflict).abc": -9,
+  "Test2 2.abc": -8.5,
   "Test2.abc": -5,
   "Ugly Beauty.abc": -6
  },
@@ -28,9 +29,13 @@
    1796011177,
    1796023672
   ],
-  "Test2 2.abc": [
+  "Test2 2 (conflict).abc": [
    1796030703,
-   1796030703
+   1796030762
+  ],
+  "Test2 2.abc": [
+   1796030774,
+   1796030774
   ],
   "Test2.abc": [
    1796018143,
