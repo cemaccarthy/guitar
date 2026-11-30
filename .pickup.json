@@ -2,6 +2,13 @@
  "app": "Pickup",
  "version": 1,
  "pinned": [],
- "order": {},
- "times": {}
+ "order": {
+  "Test.abc": -1
+ },
+ "times": {
+  "Test.abc": [
+   1796004175,
+   1796004175
+  ]
+ }
 }
