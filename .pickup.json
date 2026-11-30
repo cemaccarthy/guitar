@@ -1,14 +1,26 @@
 {
  "app": "Pickup",
  "version": 1,
- "pinned": [],
+ "pinned": [
+  "Welcome to Pickup.abc"
+ ],
  "order": {
-  "Test.abc": -1
+  "Open strings.abc": -3,
+  "Test.abc": -1,
+  "Welcome to Pickup.abc": -2
  },
  "times": {
+  "Open strings.abc": [
+   1796006815,
+   1796006815
+  ],
   "Test.abc": [
    1796004175,
    1796006778
+  ],
+  "Welcome to Pickup.abc": [
+   1796006815,
+   1796006815
   ]
  }
 }
