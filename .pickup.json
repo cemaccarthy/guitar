@@ -8,14 +8,13 @@
   "Row, Row, Row Your Boat.abc": -7,
   "Test.abc": -4,
   "Test2 2 (conflict).abc": -9,
-  "Test2 2.abc": -8.5,
   "Test2.abc": -5,
   "Ugly Beauty.abc": -6
  },
  "times": {
   "Daisy Bell.abc": [
    1796025931,
-   1796030965
+   1796031549
   ],
   "Open strings.abc": [
    1796006815,
@@ -32,10 +31,6 @@
   "Test2 2 (conflict).abc": [
    1796030703,
    1796030814
-  ],
-  "Test2 2.abc": [
-   1796030774,
-   1796030774
   ],
   "Test2.abc": [
    1796018143,
