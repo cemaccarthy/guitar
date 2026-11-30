@@ -8,6 +8,6 @@ Q:1/4=80
 %%measures 11
 %%stretchlast true
 K:C
-G2 "^vib."G2 | x4 | x4 | x4 |
+"^vib."G2 "^vib."G2 | x4 | x4 | x4 |
 x4 | x4 | x4 | x4 |
 x4 | x4 | x4 |]
