@@ -4,8 +4,6 @@
  "pinned": [],
  "order": {
   "Bah, Bah, Black Sheep!.abc": -10,
-  "Daisy Bell (conflict) (conflict).abc": -8,
-  "Daisy Bell (conflict).abc": -7.5,
   "Daisy Bell.abc": -7.5,
   "Open strings.abc": -3,
   "Row, Row, Row Your Boat.abc": -7,
@@ -19,17 +17,9 @@
    1796041465,
    1796042635
   ],
-  "Daisy Bell (conflict) (conflict).abc": [
-   1796025931,
-   1796040280
-  ],
-  "Daisy Bell (conflict).abc": [
-   1796033025,
-   1796033025
-  ],
   "Daisy Bell.abc": [
    1796032846,
-   1796032846
+   1796040280
   ],
   "Open strings.abc": [
    1796006815,
