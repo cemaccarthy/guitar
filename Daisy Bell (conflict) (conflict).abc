@@ -10,5 +10,5 @@ C:arr. Christopher MacCarthy
 K:G
 (d2 ^c2 d2) & !pv2! !f!!marcato!!tenuto!G,2 .[B,D]2 .[B,D]2 | (B2 A2 G2) & !pv2! !marcato!!tenuto!G,2 .[B,D]2 .[B,D]2 | ("^vib."!tenuto!!accent!A4 F2) & !pv2! !tenuto!!marcato!F,2 .[A,C]2 .[A,C]2 | ("^vib."!tenuto!!accent!D4 d2) & !pv2! !tenuto!!marcato!D,2 .[F,CD]2 .[F,CD]2 |
 ("^vib."B!beam-r!DE!beam-r!FGA) & !pv2! !tenuto!!marcato!G,2 .[B,D]2 .[B,D]2 | (^A!beam-r!Be!beam-r!dB!beam-r!G) & !pv2! !tenuto!!marcato!G,2 .[B,D]2 .[B,D]2 | ("^vib."!tenuto!!accent!A4 D2) & !pv2! !marcato!!tenuto!D,2 .[F,A,]2 .[F,A,]2 | !accent!"^vib."G6 & !pv2! .[G,B,D] z z2 z2 |
-(d2 ^c2 d2) & !pv2! G,2 B,2 B,2 | (B2 A2 G2) | (!tenuto!"^vib."A4 !tenuto!F2) | !tenuto!"^vib."D4 z2 |
+(d2 ^c2 d2) & !pv2! G,2 B,2 B,2 | (B2 A2 G2) & !pv2! G,2 x4 | (!tenuto!"^vib."A4 !tenuto!F2) | !tenuto!"^vib."D4 z2 |
 (!tenuto!"^vib."A6 | !tenuto!"^vib."D6) | (!tenuto!"^vib."d6 | !tenuto!"^vib."B4) z2 |]
