@@ -4,7 +4,8 @@
  "pinned": [],
  "order": {
   "Open strings.abc": -3,
-  "Test.abc": -4
+  "Test.abc": -4,
+  "Test2.abc": -5
  },
  "times": {
   "Open strings.abc": [
@@ -14,6 +15,10 @@
   "Test.abc": [
    1796011177,
    1796017780
+  ],
+  "Test2.abc": [
+   1796018143,
+   1796018143
   ]
  }
 }
