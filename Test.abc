@@ -9,4 +9,4 @@ Q:1/4=100
 C:Me
 %%swing on
 K:C
-"^let ring"A2 "^let ring"G2 "^let ring"G2 _G2 | _G2 x6 |]
+"^let ring"A2 G2 _G2 G2 | x8 |]
