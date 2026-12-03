@@ -5,12 +5,12 @@ L:1/8
 Q:1/4=110
 %%stretchlast true
 %%tuning D2 A2 D3 G3 A3 D4
-K:Eb
-G6 F2 | F E2 D- !pt!D2 E2 | A3 G G3 F | F3 =E E2 F2 |
-A3 G G3 F | F3 =E E2 F2 | _G =G2 c- !pt!c4- | !pt!c6 z2 |
-e6 d2 | d2 c2 =B3 c | e6 d2 | d2 c2 =B3 c |
-c6 B2 | B _G2 G- !pt!G2 d2 | c G2 G- !pt!G2 c2 | _G C2 C- !pt!C2 z2 |
-G6 F2 | F E2 D- !pt!D2 E2 | A3 G G3 F | F3 =E E2 F2 |
-A3 G G3 F | F3 =E E2 F2 | B3 A A3 G | G3 _G G2 =G2 |
-c3 c B2 A2 | d3 d c2 =B2 | e2 e2 d2 c2 | G6 FG |
-AA AA A4- | !pt!AA B_c B2 A2 | e8- | !pt!e6 z2 |]
+K:D
+F6 E2 | E D2 C- !pt!C2 D2 | G3 F F3 E | E3 ^D D2 E2 |
+G3 F F3 E | E3 ^D D2 E2 | =F ^F2 B- !pt!B4- | !pt!B6 z2 |
+d6 c2 | c2 B2 ^A3 B | d6 c2 | c2 B2 ^A3 B |
+B6 A2 | A =F2 F- !pt!F2 c2 | B F2 F- !pt!F2 B2 | =F B,2 B,- !pt!B,2 z2 |
+F6 E2 | E D2 C- !pt!C2 D2 | G3 F F3 E | E3 ^D D2 E2 |
+G3 F F3 E | E3 ^D D2 E2 | A3 G G3 F | F3 =F F2 ^F2 |
+B3 B A2 G2 | c3 c B2 ^A2 | d2 d2 c2 B2 | F6 EF |
+GG GG G4- | !pt!GG A_B A2 G2 | d8- | !pt!d6 z2 |]
