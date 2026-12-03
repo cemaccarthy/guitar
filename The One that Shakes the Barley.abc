@@ -7,6 +7,6 @@ Q:1/4=90
 %%tuning D2 A2 D3 G3 A3 D4
 %%measures 5
 K:D
-.A(A/2B/2) .A/2.F/2(E/2D/2) & !pv2! .F!marcato!!tenuto!D, .F!marcato!!tenuto!D, | .B(B/2A/2) .B!tenuto!!marcato!c & !pv2! .G!marcato!!tenuto!D, .G!marcato!!tenuto!D, | .A(A/2B/2) .A/2.F/2(E/2D/2) & !pv2! .F!marcato!!tenuto!D, .F!marcato!!tenuto!D, | .g/2.f/2(e/2d/2) .B!tenuto!!marcato!d & !pv2! .F!marcato!!tenuto!D, .G!marcato!!tenuto!D, :|
+.A(A/2B/2) (A/2.F/2)(E/2.D/2) & !pv2! .F!marcato!!tenuto!D, .F!marcato!!tenuto!D, | .B(B/2A/2) .B!tenuto!!marcato!c & !pv2! .G!marcato!!tenuto!D, .G!marcato!!tenuto!D, | .A(A/2B/2) (A/2.F/2)(E/2.D/2) & !pv2! .F!marcato!!tenuto!D, .F!marcato!!tenuto!D, | (g/2.f/2)(e/2.d/2) .B!tenuto!!marcato!d & !pv2! .F!marcato!!tenuto!D, .G!marcato!!tenuto!D, :|
 ff/2d/2 gg/2e/2 | ff/2d/2 e/2c/2B/2A/2 | ff/2d/2 gg/2e/2 | a/2f/2e/2d/2 cd |
 ff/2d/2 gg/2e/2 | ff/2d/2 e/2c/2B/2A/2 | d/2e/2f/2g/2 a/2f/2b/2a/2 | g/2f/2e/2d/2 Bd |]
