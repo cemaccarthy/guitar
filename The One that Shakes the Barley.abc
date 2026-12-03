@@ -1,9 +1,9 @@
 X:1
 T:The One that Shakes the Barley
-M:4/4
+M:2/4
 L:1/8
-Q:1/4=100
+Q:1/4=90
 %%stretchlast true
 %%tuning E2 A2 D3 G3 B3 E4
 K:D
-x8 | x8 | x8 | x8 |]
+AA/2B/2 A/2F/2E/2D/2 | BB/2[AB]/2 x2 | x4 | x4 |]
