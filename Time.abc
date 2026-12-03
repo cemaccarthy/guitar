@@ -2,7 +2,7 @@ X:1
 T:Time
 M:3/4
 L:1/8
-Q:1/4=100
+Q:1/4=170
 %%stretchlast true
 %%tuning E2 A2 D3 G3 B3 E4
 C:Benjamin Britten
@@ -10,4 +10,4 @@ C:arr. Christopher MacCarthy
 K:C
 g2 e2 f2 | d4 d2- | d2 f2 e2 | g4 g2- |
 g2 e2 f2 | d6 | d2 f2 e2 |
-g2 e2 f2 | d3 c c2- | c4 x2 |]
+g2 e2 f2 | d3 c c2- | c4 z2 |]
