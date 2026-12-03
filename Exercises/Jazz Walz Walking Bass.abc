@@ -6,5 +6,6 @@ Q:1/4=100
 %%stretchlast true
 %%tuning D2 A2 D3 G3 A3 D4
 K:Bb
-[B,Gdf]2 F2 D2 | B,[Gdf] D2 B,2 | [A,Gce]A, C2 _D2 | D[_GBe] A,2 _A,2 |
-G,[FBd] D2 _D2 | C[=EBd] G,2 _G,2 | [F,EAc]2 C2 =B,2 | B,[D_Ac] C2 D2 |]
+[B,Gdf]2 F2 D2 | B,[Gdf] D2 B,2 | [A,Gce]A, C2 _D2 |
+D[_GBe] A,2 _A,2 | G,[FBd] D2 _D2 | C[=EBd] G,2 _G,2 |
+[F,EAc]2 C2 =B,2 | B,[D_Ac] C2 D2 | EG x4 |]
