@@ -13,6 +13,7 @@
   "Rhythm Changes Walking Bassline.abc": -12,
   "Row, Row, Row Your Boat.abc": -8,
   "Shall The Harp Then Be Silent.abc": -16,
+  "Starry Starry Night (Vincent).abc": -18,
   "Test2.abc": -5,
   "The One that Shakes the Barley.abc": -17,
   "Ugly Beauty.abc": -9
@@ -57,6 +58,10 @@
   "Shall The Harp Then Be Silent.abc": [
    1796288358,
    1796292465
+  ],
+  "Starry Starry Night (Vincent).abc": [
+   1796292718,
+   1796292718
   ],
   "Test2.abc": [
    1796018143,
