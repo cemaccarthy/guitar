@@ -6,5 +6,5 @@ Q:1/8=205
 %%stretchlast true
 %%tuning E2 A2 D3 G3 B3 E4
 K:G
-!f!(d'!beam-l!!beam-r!^c'd') & !pv2! G [Bd] [Bd] | (b!beam-l!!beam-r!ag) & !pv2! G [Bd] [Bd] | (a2 f) & !pv2! D x2 | (d2 d') |
+!f!(d'!beam-l!!beam-r!^c'd') & !pv2! G [Bd] [Bd] | (b!beam-l!!beam-r!ag) & !pv2! G [Bd] [Bd] | (a2 f) & !pv2! F x2 | (d2 d') |
 (b/2!beam-r!d/2e/2!beam-r!f/2g/2a/2) | (^a/2!beam-r!b/2e'/2!beam-r!d'/2b/2g/2) | (!accent!a2 !accent!d) | !accent!g3 |]
