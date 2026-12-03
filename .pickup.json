@@ -23,7 +23,8 @@
   "Test2.abc": -5,
   "The Jazz Man.abc": -23,
   "The One that Shakes the Barley.abc": -17,
-  "Ugly Beauty.abc": -9
+  "Ugly Beauty.abc": -9,
+  "Weep On.abc": -26
  },
  "times": {
   "Bah, Bah, Black Sheep!.abc": [
@@ -109,6 +110,10 @@
   "Ugly Beauty.abc": [
    1796088959,
    1796088959
+  ],
+  "Weep On.abc": [
+   1796319479,
+   1796319479
   ]
  }
 }
