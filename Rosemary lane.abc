@@ -1,9 +1,9 @@
 X:1
 T:Rosemary lane
-M:4/4
+M:6/8
 L:1/8
-Q:1/4=100
+Q:3/8=100
 %%stretchlast true
 %%tuning D2 A2 D3 G3 A3 D4
-K:C
-x8 | x8 | x8 | x8 |]
+K:D
+x6 | x6 | x6 | x6 |]
