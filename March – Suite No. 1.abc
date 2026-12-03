@@ -9,5 +9,5 @@ C:Gustav Holst
 C:arr. Christopher MacCarthy
 %%pickup 1/2
 K:Eb
-!tenuto!g4 & !pv2! !tenuto!E4 | (!tenuto!f2 .!marcato!c2) (!tenuto!e2 .!marcato!c2) & !pv2! !tenuto!F,2 .[A,C]2 !tenuto!F,2 .[A,C]2 | (de!beam-r!!beam-l!dc) !tenuto!B2 .!marcato!A2 & !pv2! !tenuto!B,2 .[DB]2 !tenuto!G,2 .[B,D]2 |
+!f!!tenuto!g4 & !pv2! !tenuto!E4 | (!tenuto!f2 .!marcato!c2) (!tenuto!e2 .!marcato!c2) & !pv2! !tenuto!F,2 .[A,C]2 !tenuto!F,2 .[A,C]2 | (de!beam-r!!beam-l!dc) !tenuto!B2 .!marcato!A2 & !pv2! !tenuto!B,2 .[DB]2 !tenuto!G,2 .[B,D]2 |
 !tenuto!G2 .!marcato!c2 (cB .!marcato!c2) & !pv2! !tenuto!C2 .[EG]2 !tenuto!G,2 .[DF]2 | (!tenuto!G2 .!marcato!c2) !tenuto!!accent!g4 & !pv2! !tenuto!C2 .[EG]2 !tenuto!!accent![B,E]4 |]
