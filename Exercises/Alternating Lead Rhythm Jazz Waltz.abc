@@ -4,6 +4,6 @@ M:3/4
 L:1/8
 Q:1/4=100
 %%stretchlast true
-%%tuning D#2 G#2 C#3 F#3 A#3 D#4
+%%tuning D2 A2 D3 G3 A3 D4
 K:Bb
-B("^H"A G)F D x | x6 | x6 | x6 |]
+B("^H"A G)F DC | x6 | x6 | x6 |]
