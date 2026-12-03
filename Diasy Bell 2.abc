@@ -8,5 +8,5 @@ Q:1/8=205
 K:G
 !f!(d'!beam-l!!beam-r!^c'd') & !pv2! !tenuto!!marcato!G!beam-l!!beam-r!.B.B | (b!beam-l!!beam-r!ag) & !pv2! !tenuto!!marcato!G!beam-l!!beam-r!.B.B | (a2 f) & !pv2! !tenuto!!marcato!F!beam-l!!beam-r!.A.A | (d2 .a) & !pv2! !tenuto!!marcato!D!beam-l!!beam-r!.F.F |
 (b/2!beam-r!d/2e/2!beam-r!f/2g/2a/2) & !pv2! !tenuto!!marcato!G!beam-l!!beam-r!.B.B | (^a/2!beam-r!b/2e'/2!beam-r!d'/2b/2g/2) & !pv2! !tenuto!!marcato!G!beam-l!!beam-r!.B.B | (!accent!!tenuto!a2 !accent!.d) & !pv2! !accent!!tenuto![Dd]2 !accent!.D | !accent!g3 & !pv2! !accent!!tenuto![GB]3 |
-d' ^c' d' | b a g | a2 f |
-d2 z | a3 | d3 |]
+d'!beam-l!!beam-r!^c'd' | b!beam-l!!beam-r!ag | a2 f | d2 z |
+a3 | d3 | d'3 | b3 |]
