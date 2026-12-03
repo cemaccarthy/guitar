@@ -4,9 +4,9 @@ M:2/4
 L:1/8
 Q:1/4=90
 %%stretchlast true
-%%tuning E2 A2 D3 G3 B3 E4
+%%tuning D2 A2 D3 G3 A3 D4
 %%measures 5
 K:D
-AA/2B/2 A/2F/2E/2D/2 | BB/2A/2 Bc | AA/2B/2 A/2F/2E/2D/2 | g/2f/2e/2d/2 Bd :|
+AA/2B/2 A/2F/2E/2D/2 & !pv2! FD, FD, | BB/2A/2 Bc & !pv2! GD, GD, | AA/2B/2 A/2F/2E/2D/2 | g/2f/2e/2d/2 Bd :|
 ff/2d/2 gg/2e/2 | ff/2d/2 e/2c/2B/2A/2 | ff/2d/2 gg/2e/2 | a/2f/2e/2d/2 cd |
 ff/2d/2 gg/2e/2 | ff/2d/2 e/2c/2B/2A/2 | d/2e/2f/2g/2 a/2f/2b/2a/2 | g/2f/2e/2d/2 Bd |]
