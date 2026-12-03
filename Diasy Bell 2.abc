@@ -2,8 +2,8 @@ X:1
 T:Diasy Bell 2
 M:3/8
 L:1/8
-Q:1/8=100
+Q:1/8=205
 %%stretchlast true
 %%tuning E2 A2 D3 G3 B3 E4
 K:G
-d ^c d | B A G | A2 F | x3 |]
+d!beam-l!!beam-r!^cd | B!beam-l!!beam-r!AG | A2 F | D2 x |]
