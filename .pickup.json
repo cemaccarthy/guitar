@@ -21,6 +21,7 @@
   "Shall The Harp Then Be Silent.abc": -16,
   "Starry Starry Night (Vincent).abc": -18,
   "Test2.abc": -5,
+  "The Daemon Lover.abc": -27,
   "The Jazz Man.abc": -23,
   "The One that Shakes the Barley.abc": -17,
   "Ugly Beauty.abc": -9,
@@ -98,6 +99,10 @@
   "Test2.abc": [
    1796018143,
    1796090158
+  ],
+  "The Daemon Lover.abc": [
+   1796323813,
+   1796323813
   ],
   "The Jazz Man.abc": [
    1796308658,
