@@ -7,6 +7,8 @@ Q:1/4=100
 %%tuning D2 A2 D3 G3 A3 D4
 %%measures 9
 K:G
-z4 DE GA || B8 | z4 BA GE |
-AB E6 | z4 BA GE | AB E4 z F |
-GF ED EF GA | B4 DE GA :| x8 |]
+z4 DE GA || B8 | z4 BA GE | AB E6 |
+z4 BA GE | AB E4 z F | GF ED EF GA | B4 DE GA |
+B8 | z4 BA GE | AB E6 |
+z4 BA GE/2E/2 | AB E4 z F | GF ED EF GA |
+G8 | z4 GA BG | A8 |]
