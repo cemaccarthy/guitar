@@ -8,6 +8,7 @@ Q:1/4=100
 %%pickup 1/4
 K:F
 F2 | B3 c (BA GF) | F2 (Ac) d2 (fd) | (c/2A3/2) G/2F3/2 D3/2C/2 DF |
-F6 A2 | B3 c BA GF | F2 Ac d2 fd |
-c/2A3/2 GF D3/2C/2 DF | F6 d2 | _e3 f ed cA |
-c2 df f3 c | _e3 f ed fd | cA GF {E}D3 d |]
+F6 A2 | B3 c BA GF | F2 Ac d2 fd | c/2A3/2 GF D3/2C/2 DF |
+F6 d2 | _e3 f ed cA | c2 df f3 c |
+_e3 f ed fd | cA GF {E}D3 d | _e3 f e/2d3/2 f2 |
+F2 Ac d2 fd | c/2A3/2 G/2F3/2 D3/2C/2 DF | F6 z2 |]
