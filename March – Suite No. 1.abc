@@ -10,4 +10,4 @@ C:arr. Christopher MacCarthy
 %%pickup 1/2
 K:Eb
 !tenuto!g4 & !pv2! !tenuto!E4 | (!tenuto!f2 .c2) (!tenuto!e2 .c2) & !pv2! !tenuto!F,2 .[A,C]2 !tenuto!F,2 .[A,C]2 | (de!beam-r!!beam-l!dc) !tenuto!B2 .A2 & !pv2! !tenuto!B,2 .[DB]2 !tenuto!G,2 .[B,D]2 |
-!tenuto!G2 .c2 (cB .c2) & !pv2! !tenuto!C2 .[EG]2 !tenuto!G,2 .[DF]2 | G2 c2 g4 & !pv2! C2 [EG]2 [B,E]4 |]
+!tenuto!G2 .c2 (cB .c2) & !pv2! !tenuto!C2 .[EG]2 !tenuto!G,2 .[DF]2 | (G2 .c2) !tenuto!g4 & !pv2! C2 .[EG]2 [B,E]4 |]
