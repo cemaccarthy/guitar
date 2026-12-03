@@ -6,6 +6,6 @@ Q:3/8=75
 %%stretchlast true
 %%tuning E2 A2 D3 G3 B3 E4
 K:G
-B3 ^cBA ^G3 FAG | E3 DA^C B,6 | B3 ^cBA ^G3 FAG | E3 DA^C B,3 z2 E |
+B3 ^cBA ^G3 FAG & !pv2! z x11 | E3 DA^C B,6 | B3 ^cBA ^G3 FAG | E3 DA^C B,3 z2 E |
 BBB BAA AGG GA3/2G/2 | A3 z3 z3 z2 B, | BBB BAA AGG GA3/2G/2 |
 A6 z6 | B3 ^cBA ^G3 FAG | E3 DA^C B,6 :|
