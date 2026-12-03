@@ -2,7 +2,7 @@ X:1
 T:Ill Be Seeing You
 M:4/4
 L:1/8
-Q:1/4=95
+Q:1/4=110
 %%stretchlast true
 %%tuning D2 A2 D3 G3 A3 D4
 K:Eb
@@ -12,5 +12,5 @@ e6 d2 | d2 c2 =B3 c | e6 d2 | d2 c2 =B3 c |
 c6 B2 | B _G2 G- !pt!G2 d2 | c G2 G- !pt!G2 c2 | _G C2 C- !pt!C2 z2 |
 G6 F2 | F E2 D- !pt!D2 E2 | A3 G G3 F | F3 =E E2 F2 |
 A3 G G3 F | F3 =E E2 F2 | B3 A A3 G | G3 _G G2 =G2 |
-c3 c B2 A2 | d3 d c2 =B2 | e2 e2 d2 c2 |
-G6 FG | AA AA A4 | A x7 |]
+c3 c B2 A2 | d3 d c2 =B2 | e2 e2 d2 c2 | G6 FG |
+AA AA A4- | !pt!AA B_c B2 A2 | e8- | !pt!e6 z2 |]
