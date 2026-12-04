@@ -6,7 +6,7 @@ Q:1/4=100
 %%stretchlast true
 %%tuning D2 A2 D3 G3 A3 D4
 K:Bb
-B6 & !pv2! z B, [Fd]2 [Fd]2 | A6 & !pv2! D,E, G,C G,E, | B4 G2 & !pv2! z B, x4 | A2 B2 A2 |
+B6 & !pv2! z B, [Fd]2 [Fd]2 | A6 & !pv2! D,E, G,C G,E, | B4 G2 & !pv2! z B, E2 E2 | A2 B2 A2 |
 A4 c2 | d4 =B2 | c6- | !pt!c6 |
 f6 | _f6 | e4 c2 | e2 d2 c2 |
 g4 f2 | e4 d2 | d2 c2 =B2 | c2 G2 A2 |
