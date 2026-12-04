@@ -10,7 +10,7 @@ K:G
 (b/2!beam-r!d/2e/2!beam-r!f/2g/2a/2) & !pv2! !tenuto!!marcato!G!beam-l!!beam-r!.B.B | (^a/2!beam-r!b/2e'/2!beam-r!d'/2b/2g/2) & !pv2! !tenuto!!marcato!G!beam-l!!beam-r!.B.B | (!accent!!tenuto!a2 !accent!.d) & !pv2! !accent!!tenuto![Dd]2 !accent!.D | !accent!g3 & !pv2! !accent!!tenuto![GB]3 ||
 (!mf!d'!beam-l!!beam-r!^c'd') & !pv2! !tenuto!!marcato!G.!beam-l!!beam-r!B.B | (b!beam-l!!beam-r!ag) & !pv2! !tenuto!!marcato!G.!beam-l!!beam-r!B.B | (a2 f) & !pv2! !tenuto!!marcato!F.!beam-l!!beam-r!c.c | d2 z & !pv2! !tenuto!!marcato!D.!beam-l!!beam-r!c.c |
 (!accent!a3 & !pv2! !marcato!!tenuto!F!beam-l!!beam-r!.c.c | !accent!d3) & !pv2! !marcato!!tenuto!D!beam-l!!beam-r!.c.c | (!accent!d'3 & !pv2! !marcato!!tenuto!G!beam-l!!beam-r!.B.B | !accent!b3) & !pv2! !marcato!!tenuto!D!beam-l!!beam-r!.BB |
-(d'!beam-l!!beam-r!^c'd') & !pv2! G B B | (b!beam-l!!beam-r!ag) & !pv2! G B B | (a2 f) & !pv2! F c c | d2 z |
+(d'!beam-l!!beam-r!^c'd') & !pv2! G B B | (b!beam-l!!beam-r!ag) & !pv2! G B B | (a2 f) & !pv2! F c c | d2 z & !pv2! D c c |
 (!accent!g!beam-l!!beam-r!d')(!accent!g | f)(!beam-l!!beam-r!!accent!da) | !accent!g3- | !pt!g z z |
 (b!beam-l!!beam-r!c'b) | (a!beam-l!!beam-r!gf) | (b2 g) | e2 z |
 (d'!beam-l!!beam-r!c'b) | (a2 ^a) | b3- | !pt!b z z |
