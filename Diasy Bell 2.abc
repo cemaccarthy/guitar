@@ -14,5 +14,5 @@ K:G
 (g!beam-l!!beam-r!d')(g | f)(!beam-l!!beam-r!da) | g3- | !pt!g z z |
 (b!beam-l!!beam-r!c'b) | (a!beam-l!!beam-r!gf) | (b2 g) | e2 z |
 (d'!beam-l!!beam-r!c'b) | (a2 ^a) | b3- | !pt!b z z |
-(b!beam-l!!beam-r!c'b) | a!beam-l!!beam-r!gf | b2 g | e2 b |
+(b!beam-l!!beam-r!c'b) | (a!beam-l!!beam-r!gf) | (b2 g) | (e2 b) |
 a!beam-l!!beam-r!e'^c' | b2 a | d'3- | d'3 |]
