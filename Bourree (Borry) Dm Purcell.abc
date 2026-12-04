@@ -7,6 +7,6 @@ Q:1/4=120
 %%tuning D2 A2 D3 G3 A3 D4
 K:D
 A2 "^vib."F2 D2 & !pv2! D2 D,2 D2 | A3 B c2 & !pv2! C3 B, A,2 | !slide!d2 !slide!A2 GF & !pv2! B,2 F,2 G,2 | E4 D2 & !pv2! A,4 D,2 |
-d2 f2 B2 & !pv2! D2 D,2 D2 | e2 a2 A2 & !pv2! C4 !tab:61=5@38.45.50.55.57.62![A,C]2 | d2 e2 dc & !pv2! A2 A,2 A2 | "^vib."B4 A2 & !pv2! F3 C B,2 ::
+d2 f2 B2 & !pv2! D2 D,2 D2 | e2 a2 A2 & !pv2! C4 !tab:61=5@38.45.50.55.57.62!C2 | d2 e2 dc & !pv2! A2 A,2 A2 | "^vib."B4 A2 & !pv2! F3 C B,2 ::
 e2 c2 A2 | d3 e f2 | B2 f2 ed | c4 B2 |
 e3 d/2e/2 c2 | a3 g/2a/2 f2 | B2 c2 d3/2e/2 | "^vib."e4 !fermata!d2 :|
