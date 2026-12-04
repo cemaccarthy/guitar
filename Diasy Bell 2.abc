@@ -18,4 +18,4 @@ K:G
 (b!beam-l!!beam-r!c'b) & !pv2! E G G | (a!beam-l!!beam-r!gf) & !pv2! B, A A | (b2 g) & !pv2! E G G | e2 z & !pv2! E G G |
 (d'!beam-l!!beam-r!c'b) & !pv2! F A A | (a2 ^a) & !pv2! D F F | b3- & !pv2! G B B | !pt!b z z & !pv2! G B B |
 (b!beam-l!!beam-r!c'b) & !pv2! E G G | (a!beam-l!!beam-r!gf) & !pv2! B, A A | (b2 g) & !pv2! E G G | (e2 b) & !pv2! E G G |
-(!accent!a!beam-l!!beam-r!e')(!accent!^c' | b2) (!accent!a | !accent!d'3- | d'3) |]
+(!accent!a!beam-l!!beam-r!e')(!accent!^c' & !pv2! A, G G | b2) (!accent!a | !accent!d'3- | d'3) |]
