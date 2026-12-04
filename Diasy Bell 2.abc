@@ -11,4 +11,4 @@ K:G
 (!mf!d'!beam-l!!beam-r!^c'd') & !pv2! !tenuto!!marcato!G.!beam-l!!beam-r!B.B | (b!beam-l!!beam-r!ag) & !pv2! !tenuto!!marcato!G.!beam-l!!beam-r!B.B | (a2 f) & !pv2! !tenuto!!marcato!F.!beam-l!!beam-r!c.c | d2 z & !pv2! !tenuto!!marcato!D.!beam-l!!beam-r!c.c |
 (!accent!a3 & !pv2! !marcato!!tenuto!F!beam-l!!beam-r!.c.c | !accent!d3) & !pv2! !marcato!!tenuto!D!beam-l!!beam-r!.c.c | (!accent!d'3 & !pv2! !marcato!!tenuto!G!beam-l!!beam-r!.B.B | !accent!b3) & !pv2! !marcato!!tenuto!D!beam-l!!beam-r!.B.B |
 d' ^c' d' | b a g | a2 f | d2 z |
-g d' g | e d a | g3 |]
+g d' g | e d a | g3- | !pt!g z z |]
