@@ -5,6 +5,7 @@
  "order": {
   "Bah, Bah, Black Sheep!.abc": -6,
   "Blue and Broken Hearted.abc": -11,
+  "Bourree (Borry) Dm Purcell.abc": -34,
   "Broomfield Hill.abc": -22,
   "By That Lake Whose Gloomy Shore.abc": -28,
   "Cycling Minor 6 Chords By Minor 6.abc": -10,
@@ -41,6 +42,10 @@
   "Blue and Broken Hearted.abc": [
    1796123580,
    1796312103
+  ],
+  "Bourree (Borry) Dm Purcell.abc": [
+   1796360989,
+   1796360989
   ],
   "Broomfield Hill.abc": [
    1796307136,
