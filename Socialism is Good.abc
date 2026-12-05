@@ -10,4 +10,4 @@ Q:1/4=100
 C:Li Huanzhi
 C:arr. Christopher MacCarthy
 K:D
-(B/2c/2d/2e/2) & !pv2! (B,C) | (f3/2e/2!beam-l!fa) (b2 a2) & !pv2! (D3 F) (G2 F2) | (b3/2a/2!beam-l!fe) (d3 a) & !pv2! G2 F2 D4 | (b3/2a/2!beam-l!fe) d4 & !pv2! G2 x6 |]
+(B/2c/2d/2e/2) & !pv2! (B,C) | (f3/2e/2!beam-l!fa) (b2 a2) & !pv2! (D3 F) (G2 F2) | (b3/2a/2!beam-l!fe) (d3 a) & !pv2! (G2 F2) D4 | (b3/2a/2!beam-l!fe) d4 & !pv2! (G2 F2) D4 |]
