@@ -1,9 +1,12 @@
 X:1
 T:Socialism is Good
+T:Arraned for Solo Guitar
 M:4/4
 L:1/8
 Q:1/4=100
 %%stretchlast true
 %%tuning E2 A2 D3 G3 B3 E4
+%%pickup 1/4
+C:arr. Christopher MacCarthy
 K:D
-x8 | x8 | x8 | x8 |]
+x2 | x8 | x8 | x8 |]
