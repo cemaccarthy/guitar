@@ -32,6 +32,7 @@
   "Starry Starry Night (Vincent).abc": -18,
   "Test2.abc": -5,
   "The Daemon Lover.abc": -27,
+  "The Highroad to Kilkenny.abc": -38,
   "The Jazz Man.abc": -23,
   "The One that Shakes the Barley.abc": -17,
   "Ugly Beauty.abc": -9,
@@ -153,6 +154,10 @@
   "The Daemon Lover.abc": [
    1796323813,
    1796443791
+  ],
+  "The Highroad to Kilkenny.abc": [
+   1796451172,
+   1796451172
   ],
   "The Jazz Man.abc": [
    1796308658,
