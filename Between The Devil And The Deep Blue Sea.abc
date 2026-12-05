@@ -7,7 +7,7 @@ Q:1/4=150
 %%tuning D2 A2 D3 G3 A3 D4
 %%swing on
 K:D
-z2 F4 A,2 & !pv2! D4 F,2 D,2 | F3 A- !pt!A4 & !pv2! [D,B,]2 [F,A,]2 A,2 A,2- | z2 F=F ^F2 A,2 & !pv2! A,2 D2 B,2 x2 | F3 A- !pt!A4 |
+z2 F4 A,2 & !pv2! D4 F,2 D,2 | F3 A- !pt!A4 & !pv2! [D,B,]2 [F,A,D]2 A,2 A,2- | z2 F=F ^F2 A,2 & !pv2! A,2 D2 B,2 x2 | F3 A- !pt!A4 |
 z2 B2 B D3 | A2 Gd- !pt!d3 ^A | Ad A^G =G2 FD- | [1 D8 :|
 [2 D6 z2 || z2 z c ^A^G F^D || F ^D2 D- !pt!D4 | F2 F2 F^G F^D |
 F2 ^Ac- !pt!c4 | z2 z c BA FA | B B2 B- !pt!B3 B | =cc BA G2 =F2 |
