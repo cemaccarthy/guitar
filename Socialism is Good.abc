@@ -11,4 +11,4 @@ C:Li Huanzhi
 C:arr. Christopher MacCarthy
 K:D
 (B/2c/2d/2e/2) & !pv2! (B,C) | (f3/2e/2!beam-l!fa) (b2 a2) & !pv2! (D3 F) (G2 F2) | (b3/2a/2!beam-l!fe) (d3 a) & !pv2! (G2 F2) D4 | (b3/2a/2!beam-l!fe) d4 & !pv2! (G2 F2) D4 ||
-.f.f .f!tenuto!a (f3 e) & !pv2! .D.!marcato!F.!beam-l!A,.!marcato!F .D.!marcato!F.!beam-l!A,.!marcato!F | .d.B .d!tenuto!e !tenuto!f4 & !pv2! B,D F,D B,D F,D | .f.f .f!tenuto!a (!tenuto!b2 !tenuto!a2) & !pv2! F,C F,C B,D F,D | .e.e .e!tenuto!B !tenuto!e2 (f3/2e/2) & !pv2! E,B, E,B, x4 |]
+.f.f.!beam-l!f!tenuto!a (f3 e) & !pv2! .D.!marcato!F.!beam-l!A,.!marcato!F .D.!marcato!F.!beam-l!A,.!marcato!F | .d.B.!beam-l!d!tenuto!e !tenuto!f4 & !pv2! B,D!beam-l!F,D B,D!beam-l!F,D | .f.f.!beam-l!f!tenuto!a (!tenuto!b2 !tenuto!a2) & !pv2! F,C!beam-l!F,C B,D!beam-l!F,D | .e.e.!beam-l!e!tenuto!B !tenuto!e2 (f3/2e/2) & !pv2! E,B,!beam-l!E,B, EB, C2 |]
