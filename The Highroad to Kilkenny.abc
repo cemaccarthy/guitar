@@ -8,5 +8,5 @@ Q:3/8=100
 %%tuning E2 A2 D3 G3 B3 E4
 C:arr. Christopher MacCarthy
 K:G
-!accent!!tenuto!G2 .g (gfg) (dBG) & !pv2! G,2 .G, D2 .D G,2 .G, | (!tenuto!A2 .B) (!tenuto!c2 .d) (ecA) & !pv2! C2 .C D2 .D C2 .C | !accent!!tenuto!G2 .g (gfg) (dBG) & !pv2! G,2 .G, D2 .D G,2 .G, | (A/2B/2c)(A BGE) (!tenuto!E2 .B) & !pv2! C2 .C D2 A, B,2 .B, |
+!accent!!tenuto!G2 .g (!accent!gfg) (dBG) & !pv2! G,2 .G, D2 .D G,2 .G, | (!tenuto!!accent!A2 .B) (!tenuto!!accent!c2 .d) (ecA) & !pv2! C2 .C D2 .D C2 .C | !accent!!tenuto!G2 .g (gfg) (dBG) & !pv2! G,2 .G, D2 .D G,2 .G, | (A/2B/2c)(A BGE) (!tenuto!E2 .B) & !pv2! C2 .C D2 A, B,2 .B, |
 G2 g gfg dBG | A2 B c2 d e2 f | g2 g gfg dBG | A/2B/2cA BGE E2 B |]
