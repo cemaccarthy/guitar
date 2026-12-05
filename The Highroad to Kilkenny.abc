@@ -7,7 +7,6 @@ Q:3/8=100
 %%stretchlast true
 %%tuning E2 A2 D3 G3 B3 E4
 C:arr. Christopher MacCarthy
-%%barlines end:jend
 K:G
 !f!!accent!G2 .g (!accent!gfg) (dBG) & !pv2! G,2 .G, D2 .D G,2 .G, | (A2 .B) (c2 .d) (ecA) & !pv2! C2 .C D2 .D C2 .C | !accent!G2 .g (!accent!gfg) (dBG) & !pv2! G,2 .G, D2 .D G,2 .G, | (A/2B/2c)(A BGE) (E2 .B) & !pv2! C2 .C D2 A, B,2 .B, |
 (G2 .g) (gfg) (dBG) & !pv2! G,2 .G, D2 .D G,2 .G, | (A2 .B) (c2 .d) e2 .f & !pv2! C2 .C D2 .D (C2 .B,) | g2 .g (gfg) (dBG) & !pv2! G,2 .G, D2 .D G,2 .G, | (A/2B/2c)(A BGE) (E2 .B) & !pv2! C2 .C D2 .A, B,2 .B, :|
