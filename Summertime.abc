@@ -9,7 +9,7 @@ Q:1/4=100
 C:George Gershwin
 %%swing on
 K:F
-a3 f & !pv2! z4 | a8 & !pv2! D,2 A,2 F,2 =B,2 | a2 gf ga f2 & !pv2! F,2 D2 A,2 =B,2 | d4 A4- |
+a3 f & !pv2! z4 | a8 & !pv2! D,2 A,2 F,2 =B,2 | a2 gf ga f2 & !pv2! F,2 D2 A,2 =B,2 | d4 A4- & !pv2! D2 x6 |
 !pt!A4 a3 f | g g3- !pt!g4- | !pt!g2 fd fd fe- | !pt!e8- |
 !pt!e4 a3 f | a8- | !pt!a2 gf ga f2 |
 d4 A4- | !pt!A6 A2 | c2 Ac d2 f2 |
