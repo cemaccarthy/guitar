@@ -11,6 +11,6 @@ C:George Gershwin
 K:F
 a3 f & !pv2! z4 | a8 & !pv2! D,2 A,2 F,2 =B,2 | a2 gf ga f2 & !pv2! F,2 D2 A,2 =B,2 | d4 A4- & !pv2! D2 =B,2 F,2 D,2 |
 !pt!A4 a3 f & !pv2! A,=B, DF D A,3 | g g3- !pt!g4- & !pv2! G,2 B,2 D2 G2 | !pt!g2 fd fd fe- & !pv2! D2 G2 B,2 A,2 | !pt!e8- & !pv2! [A,EG_d]4 [E,B,F_A]4 |
-!pt!e4 a3 f & !pv2! [A,EG_d]4 A3 [Ed] | a8- & !pv2! [DAf]2 C2 A,2 D,2 | !pt!a2 gf ga f2 & !pv2! fd c=B df a2 |
+!pt!e4 a3 f & !pv2! [A,EG_d]4 A3 [Ed] | a8- & !pv2! [DAf]2 C2 A,2 D,2 | !pt!a2 gf ga f2 & !pv2! fd c=B df x2 |
 d4 A4- | !pt!A6 A2 | c2 Ac d2 f2 |
 a2 g4 f2 | d8- | !pt!d2 z2 z4 |]
