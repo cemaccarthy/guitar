@@ -40,6 +40,7 @@
   "The Highroad to Kilkenny.abc": -38,
   "The Jazz Man.abc": -23,
   "The One that Shakes the Barley.abc": -17,
+  "The Ugly Thief.abc": -45,
   "Ugly Beauty.abc": -9,
   "Wanderin.abc": -44,
   "Weep On.abc": -26
@@ -192,6 +193,10 @@
   "The One that Shakes the Barley.abc": [
    1796288501,
    1796289706
+  ],
+  "The Ugly Thief.abc": [
+   1796567787,
+   1796567787
   ],
   "Ugly Beauty.abc": [
    1796088959,
