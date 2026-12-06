@@ -7,7 +7,7 @@ Q:1/4=100
 %%tuning D2 A2 D3 G3 A3 D4
 %%pickup 1/4
 K:F
-F2 | B3 c (BA!beam-l!GF) | F2 (Ac) d2 (fd) | (c/2A3/2)!beam-l!G/2F3/2 D3/2C/2!beam-l!DF |
+F2 & !pv2! z2 | B3 c (BA!beam-l!GF) | F2 (Ac) d2 (fd) | (c/2A3/2)!beam-l!G/2F3/2 D3/2C/2!beam-l!DF |
 F6 A2 | B3 c BA!beam-l!GF | F2 Ac d2 fd | c/2A3/2!beam-l!GF D3/2C/2!beam-l!DF |
 F6 d2 | _e3 f ed!beam-l!cA | c2 df f3 c |
 _e3 f ed!beam-l!fd | cA!beam-l!GF {E}D3 d | _e3 f e/2d3/2 f2 |
