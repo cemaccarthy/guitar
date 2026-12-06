@@ -33,6 +33,7 @@
   "Row, Row, Row Your Boat.abc": -8,
   "Shall The Harp Then Be Silent.abc": -16,
   "Sleeping Beauty.abc": -38,
+  "Slieve Elva.abc": -47,
   "Socialism is Good.abc": -39,
   "Starry Starry Night (Vincent).abc": -18,
   "Summertime.abc": -40,
@@ -166,6 +167,10 @@
   "Sleeping Beauty.abc": [
    1796587005,
    1796587005
+  ],
+  "Slieve Elva.abc": [
+   1796598002,
+   1796598002
   ],
   "Socialism is Good.abc": [
    1796587005,
