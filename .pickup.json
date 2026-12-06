@@ -27,6 +27,7 @@
   "March – Suite No. 1.abc": -13,
   "Norwegian Wood.abc": -24,
   "Peter & the Wolf.abc": -31,
+  "Piano Quartet No. 1.abc": -44,
   "Rhythm Changes Walking Bassline.abc": -12,
   "Rosemary lane.abc": -21,
   "Row, Row, Row Your Boat.abc": -8,
@@ -139,6 +140,10 @@
   "Peter & the Wolf.abc": [
    1796343556,
    1796349621
+  ],
+  "Piano Quartet No. 1.abc": [
+   1796543661,
+   1796543687
   ],
   "Rhythm Changes Walking Bassline.abc": [
    1796277318,
