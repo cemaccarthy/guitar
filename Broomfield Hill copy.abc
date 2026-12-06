@@ -1,0 +1,14 @@
+X:1
+T:Broomfield Hill (copy)
+M:4/4
+L:1/8
+Q:1/4=90
+%%stretchlast true
+%%tuning D2 A2 D3 G3 A3 D4
+%%pickup 1/8
+C:Traditional
+C:arr. Bri
+K:G
+D & !pv2! D,- | G2 G3/2F/2 E2 (F3/2G/2) & !pv2! D,3 x5 | A2 A3/2F/2 D3 B |
+c c2 A B2 d3/2d/2 | A6 B3/2c/2 | d2 d3/2B/2 c2 AA |
+B3/2c/2 B3/2G/2 E2 F3/2G/2 | A3/2B/2 cd D2 EF | G6 x2 |]
