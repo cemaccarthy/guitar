@@ -41,6 +41,7 @@
   "The Jazz Man.abc": -23,
   "The One that Shakes the Barley.abc": -17,
   "Ugly Beauty.abc": -9,
+  "Wanderin.abc": -44,
   "Weep On.abc": -26
  },
  "times": {
@@ -195,6 +196,10 @@
   "Ugly Beauty.abc": [
    1796088959,
    1796088959
+  ],
+  "Wanderin.abc": [
+   1796560456,
+   1796560456
   ],
   "Weep On.abc": [
    1796319479,
