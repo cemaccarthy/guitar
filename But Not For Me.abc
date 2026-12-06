@@ -5,5 +5,6 @@ L:1/8
 Q:1/4=100
 %%stretchlast true
 %%tuning D2 A2 D3 G3 A3 D4
-K:C
-x8 | x8 | x8 | x8 |]
+%%pickup 3/4
+K:D
+x6 | x8 | x8 | x8 |]
