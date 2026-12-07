@@ -52,7 +52,8 @@
   "The Ugly Thief.abc": -43,
   "Ugly Beauty.abc": -9,
   "Wanderin.abc": -44,
-  "Weep On.abc": -45
+  "Weep On.abc": -45,
+  "Who Struck John.abc": -55
  },
  "times": {
   "'O surdato 'nnammurato.abc": [
@@ -254,6 +255,10 @@
   "Weep On.abc": [
    1796587005,
    1796587005
+  ],
+  "Who Struck John.abc": [
+   1796609353,
+   1796609353
   ]
  }
 }
