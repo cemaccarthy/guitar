@@ -7,6 +7,7 @@ Q:1/4=100
 %%stretchlast true
 %%score {RH | LH}
 %%pickup 1/8
+%%swing on
 K:D
 V:RH clef=treble
 e- |: !pt!e2 (3:2:3ded =cB z A- | !pt!A2 (3:2:3GAG =FD z ^F- |
