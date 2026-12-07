@@ -27,6 +27,7 @@
   "Guitar Song.abc": -46,
   "High Germany.abc": -33,
   "Ill Be Seeing You.abc": -19,
+  "Irish Arrangements/Tunes To Arrange/The Ugly Thief.abc": -43,
   "March of the Volunteers.abc": -34,
   "March – A Love for Three Oranges.abc": -35,
   "March – Suite No. 1.abc": -13,
@@ -50,7 +51,6 @@
   "The Highroad to Kilkenny.abc": -42,
   "The Jazz Man.abc": -23,
   "The One that Shakes the Barley.abc": -17,
-  "The Ugly Thief.abc": -43,
   "Ugly Beauty.abc": -9,
   "Wanderin.abc": -44,
   "Weep On.abc": -45,
@@ -153,6 +153,10 @@
    1796294217,
    1796295355
   ],
+  "Irish Arrangements/Tunes To Arrange/The Ugly Thief.abc": [
+   1796587005,
+   1796671554
+  ],
   "March of the Volunteers.abc": [
    1796587005,
    1796587005
@@ -244,10 +248,6 @@
   "The One that Shakes the Barley.abc": [
    1796288501,
    1796289706
-  ],
-  "The Ugly Thief.abc": [
-   1796587005,
-   1796671554
   ],
   "Ugly Beauty.abc": [
    1796088959,
