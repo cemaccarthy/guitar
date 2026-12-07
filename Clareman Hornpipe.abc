@@ -9,7 +9,7 @@ Q:1/2=70
 %%pickup 1/4
 %%swing on
 K:D
-dB & !pv2! z2 | AFEF D2 DE & !pv2! [D,A,F]2 [D,C]2 [D,A,]2 [D,A,]2 | FDFA d2 de | fedB AFDE |
+dB & !pv2! z2 | AFEF D2 DE & !pv2! [D,A,F]2 [D,A,C]2 A,2 x2 | FDFA d2 de | fedB AFDE |
 FEED E2 dB | AFEF D2 DE | FDFA d2 de | fedB AFEF |
 D2 DE D2 dB | ABde f2 ef | gfed e2 de |
 f2 fe dBAF | FEED E2 dB | AFEF D2 DE |
