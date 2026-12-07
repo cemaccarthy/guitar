@@ -9,8 +9,8 @@ Q:1/2=70
 %%pickup 1/4
 %%swing on
 K:D
-dB & !pv2! z2 | AFEF D2 DE & !pv2! !marcato!!tenuto![D,A,F]2 !wedge![A,C]2 !marcato!!tenuto![D,A,]2 !wedge!A,2 | FDFA d2 de & !pv2! !marcato!!tenuto![D,A,]2 !wedge!A,2 !marcato!!tenuto![D,CF]2 !wedge![A,D]2 | fedB AFDE & !pv2! !marcato!!tenuto!D2 [A,F]2 D2 [D,A,]2 |
-FEED E2 dB & !pv2! [D,C]2 [F,A,]2 C2 [A,DG]2 | AFEF D2 DE & !pv2! [D,D]2 A,2 D,2 A,2 | FDFA d2 de | fedB AFEF |
+dB & !pv2! z2 | AFEF D2 DE & !pv2! !marcato!!tenuto![D,A,F]2 !wedge![A,C]2 !marcato!!tenuto![D,A,]2 !wedge!A,2 | FDFA d2 de & !pv2! !marcato!!tenuto![D,A,]2 !wedge!A,2 !marcato!!tenuto![D,CF]2 !wedge![A,D]2 | fedB AFDE & !pv2! !marcato!!tenuto!D2 !wedge![A,F]2 !marcato!!tenuto!D2 !wedge![D,A,]2 |
+FEED E2 dB & !pv2! !marcato![D,C]2 [F,A,]2 C2 [A,DG]2 | AFEF D2 DE & !pv2! [D,D]2 A,2 D,2 A,2 | FDFA d2 de | fedB AFEF |
 D2 DE D2 dB | ABde f2 ef | gfed e2 de |
 f2 fe dBAF | FEED E2 dB | AFEF D2 DE |
 FDFA d2 de | fedB AFEF | D2 DE D4 |]
