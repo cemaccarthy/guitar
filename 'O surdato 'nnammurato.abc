@@ -3,11 +3,11 @@ T:'O surdato 'nnammurato
 T:arrangiato per chitarra sola
 M:2/4
 L:1/8
-Q:1/4=100
+Q:1/4=110
 %%stretchlast true
 %%tuning E2 A2 D3 G3 B3 E4
 C:Enrico Cannio
 C:arr. Cristoforo Macartti
 K:F
 (f2 c2) | .B/2.c/2.B/2.c/2 .B.d | (f2 c2) | .B/2.c/2.B/2.c/2 .B.d |
-aa/2a/2 ae | ^c=B/2d/2 cB/2d/2 || ^c z =c z | [M:4/4] FE DC _D2 C2 |]
+aa/2a/2 ae | ^c=B/2d/2 cB/2d/2 || ^c z =c z | [M:4/4] (FE DC _D2) C2 |]
