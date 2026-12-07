@@ -8,7 +8,8 @@ Q:1/4=100
 %%stretchlast true
 %%score {RH | LH}
 C:Sergei Prokofiev
-K:C
+C:arr. Christopher MacCarthy
+K:C#
 V:RH clef=treble
 x8 | x8 | x8 | x8 |]
 V:LH clef=bass
