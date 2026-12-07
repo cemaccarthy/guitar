@@ -15,4 +15,4 @@ V:RH clef=treble
 (3:2:3aba (3:2:3gag (3:2:3fgf (3:2:3efe & !pv2! [A,G]2 A2 B2 =B2 | !tenuto!d2 !tenuto!d2 (d3/2c/4d/4) !accent!!tenuto!e2 & !pv2! !tenuto!c2 !tenuto!B2 A2 !tenuto!!accent!C2 | (3:2:3efg (3:2:3fed (d3/2c/4d/4) !tenuto!!accent!e2 & !pv2! d2 c2 B2 !tenuto!!accent!C2 |]
 V:LH clef=bass
 [C,G,]6 E,2 & !pv2! !tenuto!F,,6 !tenuto!B,,2 | [C,G,]6 E,2 & !pv2! !tenuto!F,,6 !tenuto!B,,2 | [C,G,]6 E,2 & !pv2! !tenuto!F,,6 !tenuto!B,,2 |
-x8 | x8 | x8 |]
+A,2 B,2 C2 D2 | x8 | x8 |]
