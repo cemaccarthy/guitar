@@ -15,7 +15,6 @@
   "But Not For Me.abc": -29,
   "By That Lake Whose Gloomy Shore.abc": -30,
   "Carolans Cap.abc": -53,
-  "Clareman Hornpipe.abc": -56,
   "Cycling Minor 6 Chords By Minor 6.abc": -10,
   "Daisy Bell.abc": -7,
   "Diasy Bell 2.abc": -31,
@@ -27,6 +26,7 @@
   "Guitar Song.abc": -46,
   "High Germany.abc": -33,
   "Ill Be Seeing You.abc": -19,
+  "Irish Arrangements/Tunes To Arrange/Clareman Hornpipe.abc": -56,
   "Irish Arrangements/Tunes To Arrange/The Ugly Thief.abc": -43,
   "March of the Volunteers.abc": -34,
   "March – A Love for Three Oranges.abc": -35,
@@ -105,10 +105,6 @@
    1796607813,
    1796610500
   ],
-  "Clareman Hornpipe.abc": [
-   1796615600,
-   1796617750
-  ],
   "Cycling Minor 6 Chords By Minor 6.abc": [
    1796093949,
    1796094799
@@ -152,6 +148,10 @@
   "Ill Be Seeing You.abc": [
    1796294217,
    1796295355
+  ],
+  "Irish Arrangements/Tunes To Arrange/Clareman Hornpipe.abc": [
+   1796615600,
+   1796617750
   ],
   "Irish Arrangements/Tunes To Arrange/The Ugly Thief.abc": [
    1796587005,
