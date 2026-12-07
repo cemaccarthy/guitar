@@ -6,5 +6,6 @@ Q:1/2=100
 %%writing-for guitar
 %%stretchlast true
 %%tuning D2 A2 D3 G3 A3 D4
+%%pickup 1/8
 K:D
-x8 | x8 | x8 | x8 |]
+x | x8 | x8 | x8 |]
