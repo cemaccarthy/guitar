@@ -9,6 +9,6 @@ Q:1/4=66
 %%measures 6
 K:F
 f/2e/2 & !pv2! z | dc A2 c/2A/2G/2A/2 & !pv2! [F,C]4 [A,F]2 | FF F3/2G/2 Af/2e/2 & !pv2! [F,C]2 [A,C]2 [F,C]2 | dd A2 c/2A/2G/2A/2 & !pv2! [D,A,F]4 [CF]2 |
-FF F4 :| [M:1/8] F/2G/2 | [M:3/4] AA f2 ef | dd d3/2c/2 AA/2B/2 |
+FF F4 & !pv2! F2 C2 F,2 :| [M:1/8] F/2G/2 | [M:3/4] AA f2 ef | dd d3/2c/2 AA/2B/2 |
 cc c2 Ac | de f3 f/2e/2 | dc A2 c/2A/2G/2A/2 |
 FF F3/2G/2 Af/2e/2 | dc A2 c/2A/2G/2A/2 | FF F4 |]
