@@ -11,6 +11,6 @@ C:Sergei Prokofiev
 C:arr. Christopher MacCarthy
 K:F
 V:RH clef=treble
-(!tenuto!e3/2f/4g/4) .a z !tenuto!c2 !tenuto!c2 & !pv2! !tenuto![DA]6 !tenuto![A,G]2 | (!tenuto!e3/2f/4g/4) .a.a !tenuto!c2 !tenuto!c2 & !pv2! !tenuto![DA]6 !tenuto![A,G]2 | (!tenuto!e3/2f/4g/4) (3:2:3.a.a.a !tenuto!c2 !tenuto!c2 & !pv2! !tenuto![DA]6 !tenuto![A,G]2 | x8 |]
+(!tenuto!e3/2f/4g/4) .a z !tenuto!c2 !tenuto!c2 & !pv2! !tenuto![DA]6 !tenuto![A,DG]2 | (!tenuto!e3/2f/4g/4) .a.a !tenuto!c2 !tenuto!c2 & !pv2! !tenuto![DA]6 !tenuto![A,DG]2 | (!tenuto!e3/2f/4g/4) (3:2:3.a.a.a !tenuto!c2 !tenuto!c2 & !pv2! !tenuto![DA]6 !tenuto![A,DG]2 | x8 |]
 V:LH clef=bass
-[C,G,]6 E,2 & !pv2! !tenuto!F,,6 B,,2 | [C,G,]6 E,2 & !pv2! !tenuto!F,,6 B,,2 | [C,G,]6 E,2 & !pv2! !tenuto!F,,6 B,,2 | x8 |]
+[C,G,]6 E,2 & !pv2! !tenuto!F,,6 !tenuto!B,,2 | [C,G,]6 E,2 & !pv2! !tenuto!F,,6 !tenuto!B,,2 | [C,G,]6 E,2 & !pv2! !tenuto!F,,6 !tenuto!B,,2 | x8 |]
