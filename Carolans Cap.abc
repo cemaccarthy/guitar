@@ -9,7 +9,7 @@ Q:1/4=100
 %%pickup 1/8
 K:C
 G & !pv2! z | {F}ED/2C/2 EG & !pv2! CG, CE, | c3/2d/2 ed & !pv2! CG, CE, | cA GE & !pv2! [CE]F, E,C |
-D2- !pt![B,D]G/2F/2 & !pv2! G,G B,G, | {F}ED/2C/2 EG & !pv2! CG, E,C | cc de & !pv2! [CE] x3 | z2 d/2c/2A |
+D2- !pt![B,D]G/2F/2 & !pv2! G,G B,G, | {F}ED/2C/2 EG & !pv2! CG, E,C | cc de & !pv2! [CE]G x2 | z2 d/2c/2A |
 G2- !pt!Gd/2e/2 | eg ga | ge g/2e/2d/2c/2 |
 eg ag | ed de/2g/2 | ag/2e/2 g/2e/2d/2c/2 |
 d/2c/2d/2e/2 ge/2d/2 | c3/2B/4c/4 dc | AG G x |]
