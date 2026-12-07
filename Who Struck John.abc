@@ -9,6 +9,6 @@ Q:1/4=100
 %%pickup 1/8
 K:D
 V:RH clef=treble
-e- |: !pt!e2 (3:2:3z z z x4 | x8 | x8 |]
+e- |: !pt!e2 (3:2:3ded x4 | x8 | x8 |]
 V:LH clef=bass
 z |: [D,,D,]2 [E,,E,]2 [=F,,=F,]2 [E,,E,]2 | [D,,D,]2 [E,,E,]2 [=F,,=F,]2 [E,,E,]2 | [D,,D,]2 [E,,E,]2 [=F,,=F,]2 [E,,E,]2 |]
