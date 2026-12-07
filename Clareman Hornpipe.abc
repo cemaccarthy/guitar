@@ -8,5 +8,6 @@ Q:1/2=100
 %%tuning D2 A2 D3 G3 A3 D4
 %%pickup 1/4
 K:D
-dB | AFEF D2 DE | FDFA d2 de | fedB AFDE |
-FEED E2 dB | AFEF D2 DE | FDFA d2 de | fe x6 |]
+dB | AFEF D2 DE | FDFA d2 de |
+fedB AFDE | FEED E2 dB | AFEF D2 DE |
+FDFA d2 de | fedB AFEF | D2 x6 |]
