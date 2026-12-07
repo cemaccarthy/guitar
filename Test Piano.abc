@@ -14,4 +14,4 @@ V:RH clef=treble
 (cB) .c (!tenuto!F2 .G) | (cB) .c (!tenuto!B2 .A) |]
 V:LH clef=bass
 z2 | !tenuto!!marcato!E,.B, .G,!tenuto!!marcato!D, .B,.G, | !tenuto!!marcato!E,.B, .G,!tenuto!!marcato!B,, .B,.C |
-A,,E CE, x2 | x6 |]
+A,,E CE, CB, | A,,E CE, x2 |]
