@@ -10,6 +10,6 @@ C:arr. Christopher MacCarthy
 %%pickup 1/2
 %%measures 7
 K:Eb
-!f!!tenuto!!accent!g4 & !pv2! !tenuto!!accent!E4 | (!tenuto!f2 .!marcato!c2) (!tenuto!e2 .!marcato!c2) & !pv2! !tenuto!F,2 .[A,C]2 !tenuto!F,2 .[A,C]2 | (de!beam-r!!beam-l!dc) !tenuto!B2 .!marcato!A2 & !pv2! !tenuto!B,2 .[DB]2 !tenuto!G,2 .[B,D]2 |
-!tenuto!G2 .!marcato!c2 (cB .!marcato!c2) & !pv2! !tenuto!C2 .[EG]2 !tenuto!G,2 .[DF]2 | (!tenuto!G2 .!marcato!c2) !tenuto!!accent!g4 & !pv2! !tenuto!C2 .[EG]2 !tenuto!!accent![B,E]4 | (!tenuto!f2 .!marcato!c2) (!tenuto!e2 .!marcato!c2) & !pv2! !tenuto!F,2 .[A,C]2 !tenuto!F,2 .[A,C]2 |
-(de!beam-r!!beam-l!dc) !tenuto!B2 .!marcato!A2 & !pv2! !tenuto!B,2 .[DB]2 !tenuto!G,2 .[B,D]2 | !tenuto!G2 .!marcato!c2 (cd!beam-l!cB) & !pv2! !tenuto!C2 .[EG]2 !tenuto!G,2 .[DG]2 | !accent!!tenuto!c2 z2 !tenuto!!accent!B4 & !pv2! !accent!!tenuto!C2 z2 !accent!!tenuto!D4 |]
+!f!!tenuto!!accent!g4 & !pv2! !tenuto!!accent!E4 | (!tenuto!f2 .!marcato!c2) (!tenuto!e2 .!marcato!c2) & !pv2! !tenuto!F,2 .[A,C]2 !tenuto!F,2 .[A,C]2 | (de!beam-r!!beam-l!dc) !tenuto!B2 .!marcato!A2 & !pv2! !tenuto!B,2 .[DB]2 !tenuto!G,2 .[B,D]2 | !tenuto!G2 .!marcato!c2 (cB .!marcato!c2) & !pv2! !tenuto!C2 .[EG]2 !tenuto!G,2 .[DF]2 |
+(!tenuto!G2 .!marcato!c2) !tenuto!!accent!g4 & !pv2! !tenuto!C2 .[EG]2 !tenuto!!accent![B,E]4 | (!tenuto!f2 .!marcato!c2) (!tenuto!e2 .!marcato!c2) & !pv2! !tenuto!F,2 .[A,C]2 !tenuto!F,2 .[A,C]2 | (de!beam-r!!beam-l!dc) !tenuto!B2 .!marcato!A2 & !pv2! !tenuto!B,2 .[DB]2 !tenuto!G,2 .[B,D]2 | !tenuto!G2 .!marcato!c2 (cd!beam-l!cB) & !pv2! !tenuto!C2 .[EG]2 !tenuto!G,2 .[DG]2 |
+!accent!!tenuto!c2 z2 !tenuto!!accent!B4 & !pv2! !accent!!tenuto!C2 z2 !accent!!tenuto!D4 | G3 G G2 G2 | G3 G G2 G2 |]
