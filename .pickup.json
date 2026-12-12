@@ -55,6 +55,7 @@
   "Summertime.abc": -40,
   "Test Piano.abc": -49,
   "Test2.abc": -5,
+  "The Castle Of Dromore.abc": -66,
   "The Daemon Lover.abc": -41,
   "The Groves Of Dromore.abc": -65,
   "The Highroad to Kilkenny.abc": -42,
@@ -273,6 +274,10 @@
   "Test2.abc": [
    1796018143,
    1796090158
+  ],
+  "The Castle Of Dromore.abc": [
+   1797078747,
+   1797078747
   ],
   "The Daemon Lover.abc": [
    1796587005,
