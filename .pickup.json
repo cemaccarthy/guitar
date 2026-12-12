@@ -35,6 +35,7 @@
   "Ill Be Seeing You.abc": -19,
   "Irish Arrangements/Aileen Aroon.abc": -58,
   "Irish Arrangements/The Castle Of Dromore.abc": -66,
+  "Irish Arrangements/The Humours Of Kilkee.abc": -71,
   "Irish Arrangements/The Summer Is Coming.abc": -57,
   "Irish Arrangements/Tunes To Arrange/Clareman Hornpipe.abc": -56,
   "Irish Arrangements/Tunes To Arrange/The Ugly Thief.abc": -43,
@@ -63,7 +64,6 @@
   "The Daemon Lover.abc": -41,
   "The Groves Of Dromore.abc": -65,
   "The Highroad to Kilkenny.abc": -42,
-  "The Humours Of Kilkee.abc": -71,
   "The Jazz Man.abc": -23,
   "The One that Shakes the Barley.abc": -17,
   "Ugly Beauty.abc": -9,
@@ -200,6 +200,10 @@
    1797078747,
    1797080934
   ],
+  "Irish Arrangements/The Humours Of Kilkee.abc": [
+   1797118451,
+   1797119692
+  ],
   "Irish Arrangements/The Summer Is Coming.abc": [
    1796675310,
    1796675310
@@ -311,10 +315,6 @@
   "The Highroad to Kilkenny.abc": [
    1796587005,
    1797045354
-  ],
-  "The Humours Of Kilkee.abc": [
-   1797118451,
-   1797119692
   ],
   "The Jazz Man.abc": [
    1796308658,
