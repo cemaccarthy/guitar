@@ -9,7 +9,7 @@ Q:1/4=100
 %%tuning D2 A2 D3 G3 A3 D4
 %%pickup 1/4
 K:G
-d3/2c/2 & !pv2! z2 | B2 d2 cA & !pv2! G,2 D2 D2 | G2 AG FD/2E/2 & !pv2! D,2 G,2 B,2 | F2 G2 GA & !pv2! A,2 G,2 B, x |
+d3/2c/2 & !pv2! z2 | B2 d2 cA & !pv2! G,2 D2 D2 | G2 AG FD/2E/2 & !pv2! D,2 G,2 B,2 | F2 G2 GA & !pv2! A,2 G,2 B,F, |
 B2 c2 de | =f2 d2 B2 | c4 dc | B2 d2 cA |
 G2 AG FD/2E/2 | F2 G2 GA | B2 d2 (3:2:3cAG | A2 G2 G2 |
 G4 GA | B2 c2 de | =f2 gf ec | d3 c BG |
