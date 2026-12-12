@@ -9,10 +9,10 @@ Q:1/4=100
 %%tuning D2 A2 D3 G3 A3 D4
 %%pickup 1/4
 K:G
-d3/2c/2 & !pv2! z2 | B2 d2 cA & !pv2! G,2 D2 D2 | G2 AG FD/2E/2 & !pv2! E,2 B,2 B,2 | F2 G2 GA & !pv2! E,2 A,2 B,F, |
-B2 c2 de & !pv2! E,D, E,G, A,2 | =f2 d2 B2 & !pv2! C2 =F2 A,2 | c4 dc & !pv2! CD EG FE | B2 d2 cA & !pv2! B,2 E2 D2 |
-G2 AG FD/2E/2 & !pv2! B,2 D,2 E,2 | F2 G2 GA & !pv2! G,2 E2 D2 | B2 d2 (3:2:3cAG & !pv2! B,A, G,F, E,D, | A2 G2 G2 & !pv2! E,2 G,2 G,2 |
-G4 GA & !pv2! G,B, DF ED | B2 c2 de & !pv2! E2 G,2 G,A, | =f2 gf ec & !pv2! C2 =F,2 A,2 | d3 c BG & !pv2! G,2 D,E, F,A, |
-B2 c2 de & !pv2! B,2 C2 C2 | =f3 d cB & !pv2! =F2 C2 A,=F, | c4 dc & !pv2! D,E, D,G, D,A, |
-B2 d2 cA & !pv2! D,2 B,2 B,2 | G2 AG FD/2E/2 & !pv2! E,2 D2 B,2 | F2 G2 GA & !pv2! A,2 G,2 D,2 |
-B2 d2 (3:2:3cAG & !pv2! E,2 A,2 D,2 | A2 G2 G2 & !pv2! F2 D2 B,F, | G4 x2 & !pv2! [G,D]2- [G,D]2 x2 |]
+d3/2c/2 & !pv2! z2 | B2 d2 cA & !pv2! G,2 D2 D2 | G2 AG FD/2E/2 & !pv2! E,2 B,2 B,2 | F2 G2 GA & !pv2! E,2 B,F, E,D, |
+B2 c2 de & !pv2! E,G, A,2 C2 | =f2 d2 B2 & !pv2! =F2 A,2 CD | c4 dc & !pv2! EG FE B,2 | B2 d2 cA & !pv2! E2 D2 B,2 |
+G2 AG FD/2E/2 & !pv2! D,2 E,2 G,2 | F2 G2 GA & !pv2! E2 D2 B,A, | B2 d2 (3:2:3cAG & !pv2! G,F, E,D, E,2 | A2 G2 G2 & !pv2! G,2 G,2 G,B, |
+G4 GA & !pv2! DF ED E2 | B2 c2 de & !pv2! G,2 G,A, C2 | =f2 gf ec & !pv2! =F,2 A,2 G,2 | d3 c BG & !pv2! D,E, F,A, B,2 |
+B2 c2 de & !pv2! C2 C2 =F2 | =f3 d cB & !pv2! C2 A,=F, D,E, | c4 dc & !pv2! D,G, D,A, D,2 |
+B2 d2 cA & !pv2! B,2 B,2 E,2 | G2 AG FD/2E/2 & !pv2! D2 B,2 A,2 | F2 G2 GA & !pv2! G,2 D,2 E,2 |
+B2 d2 (3:2:3cAG & !pv2! A,2 D,2 F2 | A2 G2 G2 & !pv2! D2 B,F, [G,D]2- | G4 x2 & !pv2! [G,D]2 x4 |]
