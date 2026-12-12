@@ -11,6 +11,6 @@ Q:3/8=85
 K:D
 F/2G/2 & !pv2! z | A2 A A2 A & !pv2! D,FA, DFA, | B2 A AB.c & !pv2! B,FD B,DF | d2 G F2 G & !pv2! DA,D, G,B,E |
 A3- !pt!A2 B/2c/2 & !pv2! CA,E GA,C | d2 D D2 D & !pv2! [A,D]2 D, F,A,D, | E2 D DE.F & !pv2! E,G,B, D,A,D | G2 B A2 G & !pv2! EDB, G,B,D |
-F3- !pt!F2 B/2c/2 & !pv2! [D,A,]2 D, A,DF | (de).d (cd).c & !pv2! B, z z x3 | (Bc).B A2 G |
+F3- !pt!F2 B/2c/2 & !pv2! [D,A,]2 D, A,DF | (de).d (cd).c & !pv2! B,G, z z x2 | (Bc).B A2 G |
 F2 A (GF).E | D3 F2 A | GAG E2 G |
 FGA D2 F | G2 E D2 C | D3- !pt!D2 x |]
