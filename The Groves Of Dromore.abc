@@ -11,8 +11,8 @@ Q:1/4=100
 K:G
 d3/2c/2 & !pv2! z2 | B2 d2 cA & !pv2! E,G, B,A, G,E, | G2 AG FD/2E/2 & !pv2! D,F DC A,F, | F2 G2 GA & !pv2! [D,D]2 [E,B,]2 [B,E]2 |
 B2 c2 de & !pv2! G,2 D,2 [B,D]2 | =f2 d2 B2 & !pv2! E2 D2 B,A, | c4 dc & !pv2! G,F, E,D, E,2 | B2 d2 cA & !pv2! G,2 G,2 A,B, |
-G2 AG FD/2E/2 & !pv2! DF EB, G,2 | F2 G2 GA & !pv2! G,A, C2 A,2 | B2 d2 (3:2:3cAG & !pv2! G,2 E,G, E,A, | A2 G2 G2 & !pv2! B,2 D2 C2 |
-G4 GA & !pv2! B,2 A,E, D,E, | B2 c2 de & !pv2! D,G, D,A, D,2 | =f2 gf ec & !pv2! B,2 C2 E,2 | d3 c BG & !pv2! G,2 B,2 A,2 |
-B2 c2 de & !pv2! G,2 D,2 E,2 | =f3 d cB & !pv2! A,2 D,2 F2 | c4 dc & !pv2! D2 B,D B,A, |
-B2 d2 cA & !pv2! D,E, B,A, E,G,- | G2 AG FD/2E/2 & !pv2! G, x [G,D]-[G,D]- [G,D]-[G,D] | F2 G2 GA |
+G2 AG FD/2E/2 & !pv2! DF EB, D2 | F2 G2 GA & !pv2! G,2 G,A, C2 | B2 d2 (3:2:3cAG & !pv2! A,2 G,2 E,G, | A2 G2 G2 & !pv2! E,A, B,2 D2 |
+G4 GA & !pv2! C2 B,2 A,E, | B2 c2 de & !pv2! D,E, D,G, D,A, | =f2 gf ec & !pv2! D,2 B,2 C2 | d3 c BG & !pv2! E,2 G,2 B,2 |
+B2 c2 de & !pv2! A,2 G,2 D,2 | =f3 d cB & !pv2! E,2 A,2 D,2 | c4 dc & !pv2! F2 D2 B,D |
+B2 d2 cA & !pv2! B,A, D,E, B,A, | G2 AG FD/2E/2 & !pv2! E, G,2 x [G,D]-[G,D]- | F2 G2 GA & !pv2! [G,D]-[G,D] x4 |
 B2 d2 (3:2:3cAG | A2 G2 G2 | G4 x2 |]
