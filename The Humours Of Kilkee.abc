@@ -9,6 +9,6 @@ Q:3/8=100
 %%swing on
 K:G
 eaa bag & !pv2! [E,A]3 C3 | egg ged & !pv2! A,3 C3 | BAA BGG & !pv2! E3 E,3 | BAA ABd & !pv2! D3 G,3 |
-eaa bag & !pv2! B,3 D3 | egg ged & !pv2! A,3 D3 | BAA BGG & !pv2! C3 E3 | BAA A3 & !pv2! A,3 E3 ::
-efe dBd & !pv2! [CE]3 x3 | efe dBA | GAB dBA | GAB dBA |
+eaa bag & !pv2! B,3 D3 | egg ged & !pv2! A,3 D3 | BAA BGG & !pv2! C3 E3 | BAA A3 & !pv2! [E,C]3 [CE]3 ::
+efe dBd | efe dBA | GAB dBA | GAB dBA |
 efe dBd | efe dBA | ABA BAG | ABA A3 :|
