@@ -8,7 +8,7 @@ Q:3/8=100
 %%tuning D2 A2 D3 G3 A3 D4
 %%swing on
 K:G
-eaa bag & !pv2! G,3 D3 | egg ged & !pv2! B,3 D3 | BAA BGG & !pv2! E3 D3 | BAA ABd & !pv2! B,3 D,3 |
-eaa bag | egg ged | BAA BGG | BAA A3 ::
+eaa bag & !pv2! G,3 D3 | egg ged & !pv2! B,3 D3 | BAA BGG & !pv2! E3 D3 | BAA ABd & !pv2! B,3 D3 |
+eaa bag & !pv2! G,3 D3 | egg ged & !pv2! B,3 E3 | BAA BGG | BAA A3 ::
 efe dBd | efe dBA | GAB dBA | GAB dBA |
 efe dBd | efe dBA | ABA BAG | ABA A3 :|
