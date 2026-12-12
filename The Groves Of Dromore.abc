@@ -10,7 +10,7 @@ Q:1/4=100
 %%pickup 1/4
 K:G
 d3/2c/2 & !pv2! z2 | B2 d2 cA & !pv2! G,2 D2 D2 | G2 AG FD/2E/2 & !pv2! D,2 G,2 B,2 | F2 G2 GA & !pv2! A,2 G,2 B,F, |
-B2 c2 de & !pv2! E,D, E,G, A,2 | =f2 d2 B2 | c4 dc | B2 d2 cA |
+B2 c2 de & !pv2! E,D, E,G, A,2 | =f2 d2 B2 & !pv2! C2 x4 | c4 dc | B2 d2 cA |
 G2 AG FD/2E/2 | F2 G2 GA | B2 d2 (3:2:3cAG | A2 G2 G2 |
 G4 GA | B2 c2 de | =f2 gf ec | d3 c BG |
 B2 c2 de | =f3 d cB | c4 dc |
