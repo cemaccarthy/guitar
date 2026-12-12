@@ -63,6 +63,7 @@
   "The Daemon Lover.abc": -41,
   "The Groves Of Dromore.abc": -65,
   "The Highroad to Kilkenny.abc": -42,
+  "The Humours Of Kilkee.abc": -71,
   "The Jazz Man.abc": -23,
   "The One that Shakes the Barley.abc": -17,
   "Ugly Beauty.abc": -9,
@@ -310,6 +311,10 @@
   "The Highroad to Kilkenny.abc": [
    1796587005,
    1797045354
+  ],
+  "The Humours Of Kilkee.abc": [
+   1797118451,
+   1797118451
   ],
   "The Jazz Man.abc": [
    1796308658,
