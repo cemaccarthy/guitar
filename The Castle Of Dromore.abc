@@ -1,10 +1,11 @@
 X:1
 T:The Castle Of Dromore
-M:4/4
+M:6/8
 L:1/8
-Q:1/4=100
+Q:3/8=100
 %%writing-for guitar
 %%stretchlast true
 %%tuning D2 A2 D3 G3 A3 D4
-K:C
-x8 | x8 | x8 | x8 |]
+%%pickup 1/8
+K:D
+x | x6 | x6 | x6 |]
