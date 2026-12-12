@@ -10,9 +10,9 @@ Q:1/4=100
 %%pickup 1/4
 K:G
 d3/2c/2 & !pv2! z2 | B2 d2 cA & !pv2! G,2 D2 D2 | G2 AG FD/2E/2 & !pv2! E,2 B,2 B,2 | F2 G2 GA & !pv2! F,2 B,A, G,F, |
-B2 c2 de & !pv2! E,G, A,2 C2 | =f2 d2 B2 & !pv2! D2 A,2 DE | c4 dc & !pv2! GF E B,2 E- | B2 d2 cA & !pv2! E D2 B,2 D,- |
-G2 AG FD/2E/2 & !pv2! D, E,2 G,2 E- | F2 G2 GA & !pv2! E D2 B, A,G, | B2 d2 (3:2:3cAG & !pv2! F,E, D, E,2 G,- | A2 G2 G2 & !pv2! G, G,2 G, B,D |
-G4 GA & !pv2! FE D E2 G,- | B2 c2 de & !pv2! G,G, A, C2 =F,- | =f2 gf ec & !pv2! =F, A,2 G,2 D, | d3 c BG & !pv2! E,F, A, B,2 C- |
-B2 c2 de & !pv2! C C2 =F2 C- | =f3 d cB & !pv2! CA, =F,D, E,D, | c4 dc & !pv2! G,D, A, D,2 B,- |
-B2 d2 cA & !pv2! B, B,2 E,2 D- | G2 AG FD/2E/2 & !pv2! D B,2 A,2 G,- | F2 G2 GA & !pv2! G, D,2 E,2 A,- |
-B2 d2 (3:2:3cAG & !pv2! A, D,2 F2 D- | A2 G2 G2 & !pv2! DB, F,[G,D]- [G,D]-[G,D]- | G4 x2 & !pv2! [G,D] x5 |]
+B2 c2 de & !pv2! E,G, A,2 C2 | =f2 d2 B2 & !pv2! A,2 DE GF | c4 dc & !pv2! E B,2 E2 D- | B2 d2 cA & !pv2! D B,2 D,2 E,- |
+G2 AG FD/2E/2 & !pv2! E, G,2 E2 D- | F2 G2 GA & !pv2! DB, A,G, F,E, | B2 d2 (3:2:3cAG & !pv2! D, E,2 G,2 G,- | A2 G2 G2 & !pv2! G,G, B,D FE |
+G4 GA & !pv2! D E2 G,2 G, | B2 c2 de & !pv2! A, C2 =F,2 A,- | =f2 gf ec & !pv2! A, G,2 D, E,F, | d3 c BG & !pv2! A, B,2 C2 C- |
+B2 c2 de & !pv2! C =F2 C2 A, | =f3 d cB & !pv2! =F,D, E,D, G,D, | c4 dc & !pv2! A, D,2 B,2 B,- |
+B2 d2 cA & !pv2! B, E,2 D2 B,- | G2 AG FD/2E/2 & !pv2! B, A,2 G,2 D,- | F2 G2 GA & !pv2! D, E,2 A,2 D,- |
+B2 d2 (3:2:3cAG & !pv2! D, F2 D2 B, | A2 G2 G2 & !pv2! F,[G,D]- [G,D]-[G,D]- [G,D] x | G4 x2 |]
