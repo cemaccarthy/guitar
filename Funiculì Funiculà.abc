@@ -11,6 +11,6 @@ C:Luigi Denza
 C:arr. Cristoforo Macartii
 %%measures 5
 K:F
-(e3 .!accent!d) z z & !pv2! !tenuto!C2 .c .c z .c | (e3 .!accent!d) z z & !pv2! !tenuto!G2 .c .c z .c | .fz.!beam-l!e .dz.!beam-l!f & !pv2! !tenuto!C2 .c .c z .c | !accent!e3- !pt!e z z |
+(e3 .!accent!d) z z & !pv2! !tenuto!C2 .c .c z .c | (e3 .!accent!d) z z & !pv2! !tenuto!G2 .c .c z .c | .fz.!beam-l!e .dz.!beam-l!f & !pv2! !tenuto!C2 .c .c z .c | !accent!e3- !pt!e z z & !pv2! !tenuto!G2 .c .c z .c |
 (e3 .!accent!d) z z | (e3 .!accent!d) z z | .fz.!beam-l!e .dz.!beam-l!f |
 .c z .A .A z .B | .c z .B .A z .G | .F z z z2 z |]
