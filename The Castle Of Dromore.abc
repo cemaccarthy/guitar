@@ -9,7 +9,7 @@ Q:3/8=85
 %%pickup 1/8
 %%swing on
 K:D
-F/2G/2 & !pv2! z | A2 A A2 A & !pv2! D, z z x3 | B2 A AB.c | d2 G F2 G |
+F/2G/2 & !pv2! z | A2 A A2 A & !pv2! D,FA, z z x | B2 A AB.c | d2 G F2 G |
 A3- !pt!A2 B/2c/2 | d2 D D2 D | E2 D DE.F | G2 B A2 G |
 F3- !pt!F2 B/2c/2 | (de).d (cd).c | (Bc).B A2 G |
 F2 A (GF).E | D3 F2 A | GAG E2 G |
