@@ -7,6 +7,7 @@ Q:3/8=100
 %%stretchlast true
 %%tuning D2 A2 D3 G3 A3 D4
 %%pickup 1/8
+%%swing on
 K:D
 F/2G/2 | A2 A A2 A | B2 A AB.c | d2 G F2 G |
 A3- !pt!A2 B/2c/2 | d2 D D2 D | E2 D DE.F | G2 B A2 G |
