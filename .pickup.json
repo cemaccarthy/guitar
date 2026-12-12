@@ -32,6 +32,7 @@
   "High Germany.abc": -33,
   "Ill Be Seeing You.abc": -19,
   "Irish Arrangements/Aileen Aroon.abc": -58,
+  "Irish Arrangements/The Castle Of Dromore.abc": -66,
   "Irish Arrangements/The Summer Is Coming.abc": -57,
   "Irish Arrangements/Tunes To Arrange/Clareman Hornpipe.abc": -56,
   "Irish Arrangements/Tunes To Arrange/The Ugly Thief.abc": -43,
@@ -55,7 +56,6 @@
   "Summertime.abc": -40,
   "Test Piano.abc": -49,
   "Test2.abc": -5,
-  "The Castle Of Dromore.abc": -66,
   "The Daemon Lover.abc": -41,
   "The Groves Of Dromore.abc": -65,
   "The Highroad to Kilkenny.abc": -42,
@@ -183,6 +183,10 @@
    1796869184,
    1796871518
   ],
+  "Irish Arrangements/The Castle Of Dromore.abc": [
+   1797078747,
+   1797080934
+  ],
   "Irish Arrangements/The Summer Is Coming.abc": [
    1796675310,
    1796675310
@@ -274,10 +278,6 @@
   "Test2.abc": [
    1796018143,
    1796090158
-  ],
-  "The Castle Of Dromore.abc": [
-   1797078747,
-   1797080934
   ],
   "The Daemon Lover.abc": [
    1796587005,
