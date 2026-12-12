@@ -8,4 +8,4 @@ Q:1/4=100
 %%tuning D2 A2 D3 G3 A3 D4
 K:F
 [D,A,D]2 [D,A,FA]3/2[D,A,FA]/2 [D,A,FA]2 [D,A,FB]3/2[D,A,FA]/2 | A3 G/2F/2 [_DE]4 & !pv2! [_DE]4 A,4 | [F,D]2 [D,A,F]3/2[D,A,F]/2 [B,DG]2 [B,D_A]3/2[B,DA]/2 | [A,EA]4 [A,_DE]2 z2 |
-F,2 [D,A,FA]3/2[D,A,FA]/2 [D,A,FA]2 [D,A,FB]3/2[D,A,FA]/2 | A3 G/2F/2 [_DE]2 z2 & !pv2! [_DE]4 A,2 z2 | [F,D]2 x6 |]
+[F,D]2 [D,A,FA]3/2[D,A,FA]/2 [D,A,FA]2 [D,A,FB]3/2[D,A,FA]/2 | A3 G/2F/2 [_DE]2 z2 & !pv2! [_DE]4 A,2 z2 | [F,D]2 x6 |]
