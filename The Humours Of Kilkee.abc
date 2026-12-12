@@ -7,5 +7,6 @@ Q:3/8=100
 %%stretchlast true
 %%tuning D2 A2 D3 G3 A3 D4
 K:G
-eaa bag | egg ged | BAA BGG | BAA ABd |
-eaa bag | egg ged | BAA BGG | BAA A3 :|
+eaa bag | egg ged | BAA BGG |
+BAA ABd | eaa bag | egg ged |
+BAA BGG | BAA A3 | e x5 :|
