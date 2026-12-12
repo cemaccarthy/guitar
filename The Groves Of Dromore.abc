@@ -10,8 +10,8 @@ Q:1/4=100
 %%pickup 1/4
 K:G
 d3/2c/2 & !pv2! z2 | B2 d2 cA & !pv2! E,G, B,A, G,E, | G2 AG FD/2E/2 & !pv2! D,F DC A,F, | F2 G2 GA & !pv2! [D,D]2 [E,B,]2 [B,E]2 |
-B2 c2 de & !pv2! G,2 D,2 [B,D]2 | =f2 d2 B2 & !pv2! E2 D2 B,A, | c4 dc & !pv2! G,F, E,D, E,2 | B2 d2 cA & !pv2! G,2 G,2 B,D |
-G2 AG FD/2E/2 & !pv2! FE D E2 G,- | F2 G2 GA & !pv2! G,G, A, C2 A,- | B2 d2 (3:2:3cAG & !pv2! A, G,2 E, G,E, | A2 G2 G2 & !pv2! A, B,2 D2 C- |
+B2 c2 de & !pv2! G,2 D,2 [B,D]2 | =f2 d2 B2 & !pv2! E2 D2 B,A, | c4 dc & !pv2! G,F, E,D, E,2 | B2 d2 cA & !pv2! G,2 G,2 A,B, |
+G2 AG FD/2E/2 & !pv2! DE D E2 G,- | F2 G2 GA & !pv2! G,G, A, C2 A,- | B2 d2 (3:2:3cAG & !pv2! A, G,2 E, G,E, | A2 G2 G2 & !pv2! A, B,2 D2 C- |
 G4 GA & !pv2! C B,2 A, E,D, | B2 c2 de & !pv2! E,D, G,D, A,D,- | =f2 gf ec & !pv2! D, B,2 C2 E,- | d3 c BG & !pv2! E, G,2 B,2 A,- |
 B2 c2 de & !pv2! A, G,2 D,2 E,- | =f3 d cB & !pv2! E, A,2 D,2 F- | c4 dc & !pv2! F D2 B, DB, |
 B2 d2 cA & !pv2! A,D, E,B, A,E, | G2 AG FD/2E/2 & !pv2! G,2 x [G,D]- [G,D]-[G,D]- | F2 G2 GA & !pv2! [G,D] x5 |
