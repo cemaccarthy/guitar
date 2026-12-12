@@ -7,4 +7,4 @@ Q:1/4=100
 %%stretchlast true
 %%tuning D2 A2 D3 G3 A3 D4
 K:F
-[D,A,D]2 [D,A,FA]3/2[D,A,FA]/2 x4 | x8 | x8 | x8 |]
+[D,A,D]2 [D,A,FA]3/2[D,A,FA]/2 [D,A,FA]2 x2 | x8 | x8 | x8 |]
