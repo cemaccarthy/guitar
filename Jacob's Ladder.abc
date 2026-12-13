@@ -7,5 +7,6 @@ Q:1/2=100
 %%stretchlast true
 %%tuning D2 A2 D3 G3 A3 D4
 K:Eb
-[E,B,G]2 [E,B,G]6 | [E,B,G]2 [E,B,G]6 | [E,EGB]2 [E,EGB]6 | [E,EGB]2 [E,B,G]6 |
-[B,DF]2 [B,DF]6 | [B,DF]2 [B,DF]6 | [A,EA]2 [A,Ac]6 | [E,Ac]2 [EGB]6 |]
+[E,B,G]2 [E,B,G]6 | [E,B,G]2 [E,B,G]6 | [E,EGB]2 [E,EGB]6 |
+[E,EGB]2 [E,B,G]6 | [B,DF]2 [B,DF]6 | [B,DF]2 [B,DF]6 |
+[A,EA]2 [A,Ac]6 | [E,Ac]2 [EGB]6 | E,2 x6 |]
