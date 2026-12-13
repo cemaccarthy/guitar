@@ -8,4 +8,4 @@ Q:1/4=100
 %%tuning D2 A2 D3 G3 A3 D4
 %%pickup 1/4
 K:D
-A2 | x6 | x6 | x6 |]
+A2 & !pv2! D,2 | x6 | x6 | x6 |]
