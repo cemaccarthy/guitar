@@ -11,4 +11,4 @@ K:F
 [B,DG]2 [B,D]2 | [CF]2 [CFA]2 | [CEGc]3 [E,CGB] | [F,CFA]4 |
 [F,A,Fc]3 [FBd] | [F,Ac]2 [F,CA]2 | [Cc]3 [_DGB] & !pv2! A2 E x | [D,FB]2 [D,A,FA]2 |
 [B,G]2 [G,D]2 | [CEA]3 [CEG] | [F,A,F]4 :|
-[D,A,F]4 | [=B,DF]3 [B,DE] | [G,DG][=B,DF] E x |]
+[D,A,F]4 | [=B,DF]3 [B,DE] | [G,DG][=B,DF] [DE] x |]
