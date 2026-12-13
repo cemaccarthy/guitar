@@ -9,7 +9,7 @@ Q:1/4=100
 C:Handel
 C:arr. Bri
 K:F
-a2 df ed & !pv2! D2 F2 G2 | _d/2=d/2e A a2 g & !pv2! A3 G FE | _g/2=g/2a d c2 =B/2A/2 & !pv2! DE _G=G A_G | =B/2c/2d G g2 f & !pv2! G3 A =BG |
-e/2f/2g c B2 A/2F/2 & !pv2! CD EF GE | A/2B/2c F f2 e & !pv2! F3 G, A,F, | d/2e/2f e/2f/2g ed & !pv2! B,2 G,2 B,2 |
-_d2 z A A/2=B/2c & !pv2! A,4 A,2 | =B/2_d/2=d _d/2=d/2e d/2e/2f & !pv2! G2 E2 F2 | e/2f/2g f/2g/2a g_g & !pv2! _D2 =D2 A,2 |
-g3 b/2a/2 g/2f/2e/2d/2 & !pv2! B,2 G,2 E2 | _d=d A2 _d2 & !pv2! AG A2 A,2 | d6 & !pv2! [D,D]6 |]
+E,2 a2 df & !pv2! D2 F2 G2 | ed _d/2=d/2e Aa- & !pv2! A3 G FE | ag _g/2=g/2a dc- & !pv2! DE _G=G A_G | c=B/2A/2 B/2c/2d Gg- & !pv2! G3 A =BG |
+gf e/2f/2g cB- & !pv2! CD EF GE | BA/2F/2 A/2B/2c Ff- & !pv2! F3 G, A,F, | fe d/2e/2f e/2f/2g & !pv2! B,2 G,2 B,2 | ed _d2 z A & !pv2! A,4 A,2 |
+A/2=B/2c B/2_d/2=d _d/2=d/2e & !pv2! G2 E2 F2 | d/2e/2f e/2f/2g f/2g/2a & !pv2! _D2 =D2 A,2 | g_g =g3 b/2a/2 & !pv2! B,2 G,2 E2 |
+g/2f/2e/2d/2 _d=d A2 & !pv2! AG A2 A,2 | _d2 =d4- & !pv2! [D,D]6 | d2 x4 |]
