@@ -67,6 +67,7 @@
   "The Groves Of Dromore.abc": -65,
   "The Highroad to Kilkenny.abc": -42,
   "The Jazz Man.abc": -23,
+  "The Maid In Bedlam.abc": -74,
   "The One that Shakes the Barley.abc": -17,
   "Ugly Beauty.abc": -9,
   "Wanderin.abc": -44,
@@ -329,6 +330,10 @@
   "The Jazz Man.abc": [
    1796308658,
    1796309813
+  ],
+  "The Maid In Bedlam.abc": [
+   1797122011,
+   1797122011
   ],
   "The One that Shakes the Barley.abc": [
    1796288501,
