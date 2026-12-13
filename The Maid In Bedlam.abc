@@ -9,5 +9,5 @@ Q:1/4=100
 %%pickup 1/8
 K:D
 D & !pv2! z | [FA]3/2[GB]/2 [FA][DF] B3/2c/2 [Dd]B & !pv2! D,2 D2 G,G FD/2G/2 | [FA]3/2[DF]/2 E3/2F/2 D2 z [EA] & !pv2! A,2 G,2 F,D, DC |
-[DFd]3/2[Ac]/2 [Bd][^Ge] d3/2c/2 [=GB][FA] & !pv2! B,A, ^G,E, A,2 x2 | [DB]A dF [CA]2 z A | d3/2c/2 [Ad][Be] dc [GB][FA] |
+[DFd]3/2[Ac]/2 [Bd][^Ge] d3/2c/2 [=GB][FA] & !pv2! B,A, ^G,E, [A,A]2 x2 | [DB]A dF [CA]2 z A | d3/2c/2 [Ad][Be] dc [GB][FA] |
 BA [CG][DF] [DB]2 z [Gc] | [Fd]3/2[Ac]/2 [GB][FA] [GB]3/2[DAc]/2 [DAd][DGB] | [DFA][DF] E3/2F/2 D2 x2 |]
