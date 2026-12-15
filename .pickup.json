@@ -67,6 +67,7 @@
   "Test Piano.abc": -49,
   "Test2.abc": -5,
   "The Daemon Lover.abc": -41,
+  "The Days Of Wine And Roses.abc": -78,
   "The Groves Of Dromore.abc": -65,
   "The Highroad to Kilkenny.abc": -42,
   "The Jazz Man.abc": -23,
@@ -333,6 +334,10 @@
   "The Daemon Lover.abc": [
    1796587005,
    1796587005
+  ],
+  "The Days Of Wine And Roses.abc": [
+   1797341630,
+   1797341630
   ],
   "The Groves Of Dromore.abc": [
    1797074839,
