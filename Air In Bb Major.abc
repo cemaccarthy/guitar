@@ -8,4 +8,4 @@ Q:1/4=100
 %%tuning D2 A2 D3 G3 A3 D4
 %%pickup 1/4
 K:Bb
-[DB][A,c] & !pv2! F,2 | [B,Fd]2 cd ed d2- & !pv2! x2 [F,A]2 [G,B]3 [F,A] | !pt!de/2d/2 cB/2c/2 AF b2 & !pv2! [E,G]2 ED C2 [D,F]2 | bc'/2b/2 x6 |]
+[DB][A,c] & !pv2! F,2 | [B,Fd]2 cd ed d2- & !pv2! x2 [F,A]2 [G,B]3 [F,A] | !pt!de/2d/2 cB/2c/2 AF b2- & !pv2! [E,G]2 ED C2 [D,F]2 | !pt!bc'/2b/2 x6 |]
