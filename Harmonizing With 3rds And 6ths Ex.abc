@@ -11,7 +11,7 @@ Q:1/4=100
 K:Eb
 V:RH clef=treble
 z [EG] [FA][_G=A] [=GB][CE] [DF][EG] | z [FA] [EG][A,=B,] z4 | z [DF]/2[CE]/2 [B,D][CE] [EG][GB] [Ac][B_d]- |
-!pt![B_d]6 [ce][Ac] | z4 z [FA] [_GB][=Ac] | z [B_d] [=Ac][_GB] z [_Ac] x2 |]
+!pt![B_d]6 [ce][Ac] | z4 z [FA] [_GB][=Ac] | z [B_d] [=Ac][_GB] z [_Ac] [=GB] x |]
 V:LH clef=bass
 x8 | x8 | x8 |
 x8 | x8 | x8 |]
