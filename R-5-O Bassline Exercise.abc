@@ -9,7 +9,7 @@ Q:1/4=100
 K:C
 V:RH clef=treble
 [ABdf]8 | [^GBde]8 | [GAc^d]8 | [^FAcd]8 |
-[FG^A^c]8 | [EG^Ac]8 | [^DF^GB]8 | [DF^A]8 |]
+[FG^A^c]8 | [EG^Ac]8 | [^DF^GB]8 | [DF^G^A]8 |]
 V:LH clef=bass
 x8 | x8 | x8 | x8 |
 x8 | x8 | x8 | x8 |]
