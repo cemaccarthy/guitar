@@ -7,6 +7,6 @@ Q:1/4=100
 %%stretchlast true
 %%tuning D2 A2 D3 G3 A3 D4
 K:Bb
-Fd Ge Af Ge & !pv2! B,8 | B,G C_A _DB CA & !pv2! E,8 | Fd Ge Af Ge & !pv2! B,8 |
-Fd Ge Af Ge & !pv2! B,8 | B,G C_A _DB CA | B,G C_A _DB CA |
-Fd Ge Af Ge | Fd Ge Af _A=e | Ge _A=e =Af _Ae |]
+Fd Ge Af Ge & !pv2! B,8 | B,G C_A _DB CA & !pv2! E,8 | Fd Ge Af Ge & !pv2! B,8 | Fd Ge Af Ge & !pv2! B,8 |
+B,G C_A _DB CA | B,G C_A _DB CA | Fd Ge Af Ge |
+Fd Ge Af _A=e | Ge _A=e =Af _Ae | Ge x6 |]
