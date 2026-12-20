@@ -13,7 +13,7 @@ V:RH clef=treble
 [Gc]2 [Ac]2 [GB]2 [GB]2 | [EA]4 E4 | [DG]2 [DG]2 [FA]2 [FA]2 | G8 |
 [GB]2 [GB]2 [FA]2 [FA]2 | [DG]4 D4 | [Gd]2 [Gd]2 [Ge]2 [Ge]2 | [FA]8 |
 [Gc]2 [Ac]2 [GB]2 [GB]2 | [EA]4 E4 | [DG]2 [DG]2 [FA]2 [FA]2 | G8 |
-[Gd]2 [Gd]2 [Gc]2 [Fc]2 | [EB]4 E4 | [Ec]2 [Ec]2 [Ee]2 x2 |]
+[Gd]2 [Gd]2 [Gc]2 [Fc]2 | [EB]4 E4 | [Ec]2 [Ec]2 [Ee]2 [Ee]2 |]
 V:LH clef=bass
 x8 | x8 | x8 | x8 |
 x8 | x8 | x8 | x8 |
