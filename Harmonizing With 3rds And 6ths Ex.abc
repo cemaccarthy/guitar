@@ -16,11 +16,11 @@ z4 z [FA] [_GB][=Ac] | z [B_d] [=Ac][_GB] z [_Ac] [GB][F=A]- | !pt![F=A]8 | z [A
 z [B,G] [CA][_D=A] [=DB][G,E] [A,F][B,G] | z [CA] [B,G][D,=B,] z4 | z [DF]/2[CE]/2 [B,D][CE] [EG][GB] [Ec][F_d]- | !pt![F_d]6 [_Ge][Ec] |
 z4 z [CA] [_DB][Ec] | z [F_d] [Ec][_DB] z [Ec] [DB][C=A]- | !pt![C=A]8 | z [E=B] [_D=A][C_A] z4 |]
 z [B,G] [CA][_D=A] [=DB][CE] [DF][EG] | z [CA] [B,G][A,=B,] z4 | z [DF]/2[CE]/2 [B,D][CE] [EG][GB] [Ec][F_d]- | !pt![F_d]6 [_Ge][Ac] |
-z4 z [FA] [_GB][Ec] | z [F_d] [Ec][GB] z [Ec] [_DB][F=A]- | !pt![F=A]8 |]
+z4 z [FA] [_GB][Ec] | z [F_d] [Ec][GB] z [Ec] [_DB][F=A]- | !pt![F=A]8 | z =B x6 |]
 V:LH clef=bass
 x8 | x8 | x8 | x8 |
 x8 | x8 | x8 | x8 |]
 x8 | x8 | x8 | x8 |
 x8 | x8 | x8 | x8 |]
 x8 | x8 | x8 | x8 |
-x8 | x8 | x8 |]
+x8 | x8 | x8 | x8 |]
