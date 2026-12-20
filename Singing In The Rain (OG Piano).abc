@@ -9,6 +9,6 @@ Q:1/4=100
 C:Haydn
 K:G
 V:RH clef=treble
-[GB]2 [GB]2 [FA]2 [FA]2 | [DG]4 D4 | [Gd]2 [Gd]2 [Ge]2 [Ge]2 | x8 |]
+[GB]2 [GB]2 [FA]2 [FA]2 | [DG]4 D4 | [Gd]2 [Gd]2 [Ge]2 [Ge]2 | [FA]8 |]
 V:LH clef=bass
 x8 | x8 | x8 | x8 |]
