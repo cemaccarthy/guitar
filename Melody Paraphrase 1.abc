@@ -11,7 +11,7 @@ K:G
 V:RH clef=treble
 !accent!.B3 B AG A2 | G4 z D2 D | Bc d2 ee dc | A8 |
 cd cB B2 AB | A3 E- !pt!E4 | GA GA BA AB/2A/2 |
-G8 | B B2 A2 A3 | G3 D D4 |]
+G8 | B B2 A2 A3 | G3 D- !pt!D4 |]
 V:LH clef=bass
 x8 | x8 | x8 | x8 |
 x8 | x8 | x8 |
