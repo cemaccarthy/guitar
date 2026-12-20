@@ -9,4 +9,4 @@ Q:1/4=100
 %%pickup 1/4
 %%swing on
 K:G
-(3:2:3adc & !pv2! [D,Fc]2 | x8 | x8 | x8 |]
+(3:2:3adc & !pv2! [D,C=F]2 | x8 | x8 | x8 |]
