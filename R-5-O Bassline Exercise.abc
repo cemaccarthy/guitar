@@ -13,5 +13,5 @@ V:RH clef=treble
 [^DF^GB]8 | [DF^G^A]8 | [D^DG^A]8 |]
 V:LH clef=bass
 B,,2 B,2 F,2 B,,2 | E,2 B,,2 E,,2 B,,2 | A,,2 ^D,2 A,,2 ^D,,2 |
-D,2 D,,2 A,,2 D,2 | G,,2 ^C,2 x4 | x8 |
+D,2 D,,2 A,,2 D,2 | G,,2 ^C,2 G,2 x2 | x8 |
 x8 | x8 | x8 |]
