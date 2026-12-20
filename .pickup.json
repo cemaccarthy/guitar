@@ -51,6 +51,7 @@
   "March – Suite No. 1.abc": -13,
   "Melody Paraphrase 1.abc": -81,
   "Menuet In D.abc": -73,
+  "Misteriosi.abc": -84,
   "Norwegian Wood.abc": -36,
   "Oboe Concerto.abc": -54,
   "Peter & the Wolf.abc": -37,
@@ -275,6 +276,10 @@
   "Menuet In D.abc": [
    1797120749,
    1797121985
+  ],
+  "Misteriosi.abc": [
+   1797775603,
+   1797775603
   ],
   "Norwegian Wood.abc": [
    1796587005,
