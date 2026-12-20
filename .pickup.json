@@ -58,6 +58,7 @@
   "Row, Row, Row Your Boat.abc": -8,
   "Sarsfield's Lamentation.abc": -59,
   "Shall The Harp Then Be Silent.abc": -16,
+  "Singing In The Rain (OG Piano).abc": -80,
   "Sleeping Beauty.abc": -38,
   "Slieve Elva.abc": -47,
   "Socialism is Good.abc": -39,
@@ -299,6 +300,10 @@
   "Shall The Harp Then Be Silent.abc": [
    1796288358,
    1796295690
+  ],
+  "Singing In The Rain (OG Piano).abc": [
+   1797749514,
+   1797749514
   ],
   "Sleeping Beauty.abc": [
    1796587005,
