@@ -7,13 +7,13 @@ Q:1/4=120
 %%stretchlast true
 %%score {RH | LH}
 %%swing on
-%%measures 9
+%%measures 10
 K:Eb
 V:RH clef=treble
-z G A=A BE FG | z A G=B, z4 | z F/2E/2 DE GB c_d- |
-!pt!_d6 ec | z4 z A Bc | z _d cB z c B=A- |
-!pt!=A8 | z =B =A_A z4 | x8 |]
+z G A=A BE FG | z A G=B, z4 | z F/2E/2 DE GB c_d- | !pt!_d6 ec |
+z4 z A Bc | z _d cB z c B=A- | !pt!=A8 |
+z =B =A_A z4 | x8 | x8 |]
 V:LH clef=bass
-x8 | x8 | x8 |
+x8 | x8 | x8 | x8 |
 x8 | x8 | x8 |
 x8 | x8 | x8 |]
