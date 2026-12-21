@@ -10,6 +10,8 @@ Q:1/4=100
 %%swing on
 K:Eb
 V:RH clef=treble
-z G A=A BE FG | z A G=B, z4 | z F/2E/2 DE GA B_d- | !pt!_d6 x2 |]
+z G A=A BE FG | z A G=B, z4 | z F/2E/2 DE GA B_d- |
+!pt!_d6 ec | z4 z x3 |]
 V:LH clef=bass
-x8 | x8 | x8 | x8 |]
+x8 | x8 | x8 |
+x8 | x8 |]
