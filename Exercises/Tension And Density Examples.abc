@@ -10,7 +10,7 @@ Q:1/4=100
 K:C
 V:RH clef=treble
 [G,A,CF][CEFA] z [G,A,CF] [F,A,B,D]2 [F,^G,B,E][G,B,DF] | [A,B,DG][G,A,DE] [A,B,DG][^CEG^A]- !pt![CEGA]2 [CFG=A][EFAc] | z [CEFA] z [G,A,CF] [F,A,CE][B,EFG] [F,_A,B,_E][E,G,B,D]- | !pt![E,G,B,D]8 |
-[A,CDF][CDFA] z [A,CDF] [F,A,B,D]2 [F,A,B,E][A,B,DF] | [A,B,DG][^F,G,DE] [A,B,DG][^C^FG_B]- !pt![CFGB]2 [C^DGA][E=FGc] | z [CEFA] z [A,CDF] [F,A,CE][A,FG] x2 |]
+[A,CDF][CDFA] z [A,CDF] [F,A,B,D]2 [F,A,B,E][A,B,DF] | [A,B,DG][^F,G,DE] [A,B,DG][^C^FG_B]- !pt![CFGB]2 [C^DGA][E=FGc] | z [CEFA] z [A,CDF] [F,A,CE][A,B,FG] x2 |]
 V:LH clef=bass
 x8 | x8 | x8 | x8 |
 x8 | x8 | x8 |]
