@@ -7,6 +7,6 @@ Q:1/4=100
 %%stretchlast true
 %%tuning E2 A2 D3 G3 B3 E4
 %%measures 5
-K:Eb
-[EBdg]2 [EBdgb]2 [CBegc']2 [CGBe]2 | [CAef]2 [FAeg]2 [=EAdg]2 [=B,Adf]2 | [EBdg]2 [EBdgb]2 [CBegc']2 [CGBe]2 |
-[A,Gce]2 g2 [_DF_ceg]4 | x8 |]
+K:F
+[_EBdg]2 [EBdgb]2 [CB_egc']2 [CGBe]2 | [C_A_ef]2 [FAeg]2 [EAdg]2 [=B,Adf]2 | [_EBdg]2 [EBdgb]2 [CB_egc']2 [CGBe]2 |
+[_A,Gc_e]2 g2 [_DF_ceg]4 | x8 |]
