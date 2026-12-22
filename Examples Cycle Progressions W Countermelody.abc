@@ -11,7 +11,7 @@ Q:1/4=120
 K:Eb
 V:RH clef=treble
 z c =B_B .=A2 .D2 | !tenuto!B2 =AG z c z c- | !pt!c2 BA .G2 FG- | !pt!G8 |]
-z c =B_B .=A2 .D2 | !tenuto!B2 =AG z c z c- | !pt!c2 x6 |]
+z c =B_B .=A2 .D2 | !tenuto!B2 =AG z c z c- | !pt!c2 BA x4 |]
 V:LH clef=bass
 G,4 _G,4 | F,4 =E,4 | E,4 D,3 D,- | !pt!D,E, D,_D,- !pt!D,4 |]
 x8 | x8 | x8 |]
