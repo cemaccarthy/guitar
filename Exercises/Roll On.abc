@@ -9,10 +9,10 @@ Q:1/4=100
 %%pickup 1/4
 K:Eb
 V:RH clef=treble
-[Ge]2 | [GB]4 [Ge]2 | [EG]4 E2 |
-[EG]2 F2 [EG]2 | [FB]4 [EB]2 | [Ec]2 [Ec]2 [Ee]2 |
-[GB]2 [EG]2 [EG]2 | [GB] [EG]3 [DF]2 | E4 B2 |]
+[Ge]2 | [GB]4 [Ge]2 | [EG]4 E2 | [EG]2 F2 [EG]2 |
+[FB]4 [EB]2 | [Ec]2 [Ec]2 [Ee]2 | [GB]2 [EG]2 [EG]2 | [GB] [EG]3 [DF]2 |
+E4 B2 | e4 e2 | =e4 x2 |]
 V:LH clef=bass
-x2 | x6 | x6 |
-x6 | x6 | x6 |
+x2 | x6 | x6 | x6 |
+x6 | x6 | x6 | x6 |
 x6 | x6 | x6 |]
