@@ -6,7 +6,7 @@ Q:1/4=100
 %%writing-for piano
 %%stretchlast true
 %%score {RH | LH}
-K:G
+K:Eb
 V:RH clef=treble
 x6 | x6 | x6 | x6 |]
 V:LH clef=bass
