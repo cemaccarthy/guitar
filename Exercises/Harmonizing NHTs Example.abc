@@ -6,6 +6,7 @@ Q:1/4=100
 %%writing-for piano
 %%stretchlast true
 %%score {RH | LH}
+%%swing on
 K:Eb
 V:RH clef=treble
 [A,CEF][B,DFG] [CEFA][EGAc] [DEGB][EGAc] [FGBd][DEGB] | [EGAc][FGBd] [GAce][EGAc] [FGBd][GAce] [Bdfg][Acef] | x8 | x8 |]
