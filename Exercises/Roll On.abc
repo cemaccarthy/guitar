@@ -1,13 +1,13 @@
 X:1
 T:Roll On
-M:4/4
+M:3/4
 L:1/8
 Q:1/4=100
 %%writing-for piano
 %%stretchlast true
 %%score {RH | LH}
-K:C
+K:G
 V:RH clef=treble
-x8 | x8 | x8 | x8 |]
+x6 | x6 | x6 | x6 |]
 V:LH clef=bass
-x8 | x8 | x8 | x8 |]
+x6 | x6 | x6 | x6 |]
