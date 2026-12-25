@@ -8,6 +8,6 @@ Q:1/4=100
 %%score {RH | LH}
 K:F
 V:RH clef=treble
-z [Af]3 ^G x3 | x8 | x8 | x8 |]
+z [Af]3 [^Ge] x3 | x8 | x8 | x8 |]
 V:LH clef=bass
 z [D,=B,]3 x4 | x8 | x8 | x8 |]
