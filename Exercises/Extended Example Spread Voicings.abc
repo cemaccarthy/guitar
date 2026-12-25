@@ -10,4 +10,4 @@ K:F
 V:RH clef=treble
 z [Af]3 [^Ge][dc'] z [ca]- | !pt![ca]3 x5 | x8 | x8 |]
 V:LH clef=bass
-z [D,=B,]3 [D,_B,][^G,F] z [=G,E]- | !pt![G,E]3 [^F,_E] z F, x2 | x8 | x8 |]
+z [D,=B,]3 [D,_B,][^G,F] z [=G,E]- | !pt![G,E]3 [^F,_E] z [F,E] z E | x8 | x8 |]
