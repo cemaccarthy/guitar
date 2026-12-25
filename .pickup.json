@@ -38,6 +38,7 @@
   "Exercises/Nobody Knows Melody 1.abc": -96,
   "Exercises/Planing Examples.abc": -88,
   "Exercises/Roll On.abc": -95,
+  "Exercises/Spread 4-Note voicing Ex.abc": -98,
   "Exercises/Tension And Density Examples.abc": -92,
   "Fanny Power.abc": -52,
   "Flee As A Bird.abc": -70,
@@ -237,6 +238,10 @@
   "Exercises/Roll On.abc": [
    1797999671,
    1798001226
+  ],
+  "Exercises/Spread 4-Note voicing Ex.abc": [
+   1798157859,
+   1798157859
   ],
   "Exercises/Tension And Density Examples.abc": [
    1797930060,
