@@ -11,4 +11,4 @@ K:G
 V:RH clef=treble
 z2 z E GE G2 & !pv2! [B,C]8 | B2 B6 & !pv2! [DG]8 | z2 z E GE G2 & !pv2! [G,B,D]8 | x8 |]
 V:LH clef=bass
-[A,,G,]8 | [=F,,_E,A,]8 | [E,,B,,F,]8 | x8 |]
+[A,,G,]8 | [=F,,_E,A,]8 | [E,,B,,F,]8 | [A,,G,]8 |]
