@@ -14,12 +14,12 @@ c4 A2 F2 | B2 G2 E4 | z2 A2 F2 D2 | B,8 |
 !accent!c2 z .A z .F2 !accent!B- | !pt!BG E- !pt!E3 z z | !accent!A3 .F .D2 z !marcato!B,- | !pt!B,8 |
 z6 C2 | F4 ^F4 | G4 ^G4 | A4 F2 d2 |
 c8 | z6 C z | F2 z ^F- !pt!F2 G z | ^G6 z A- |
-!pt!A2 z F2 d2 c- | !pt!c8 | z6 f2 |
-_B4 f2 B2- | !pt!_B2 f2 B2 ^f2 | ^d4 B4 |]
+!pt!A2 z F2 d2 c- | !pt!c8 | z6 f2 | _B4 f2 B2- |
+!pt!_B2 f2 B2 ^f2 | ^d4 B4 | ^A8 |]
 V:LH clef=bass
 x8 | x8 | x8 | x8 |
 x8 | x8 | x8 | x8 |
 x8 | x8 | x8 | x8 |
 x8 | x8 | x8 | x8 |
-x8 | x8 | x8 |
+x8 | x8 | x8 | x8 |
 x8 | x8 | x8 |]
