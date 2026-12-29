@@ -8,6 +8,6 @@ Q:1/4=100
 %%score {RH | LH}
 K:C
 V:RH clef=treble
-CF DG EA FB | Gc Ad Be c2 | CF DG _EA FB | Gc A x5 |]
+CF DG EA FB | Gc Ad Be c2 | CF DG _EA FB | Gc Ad x4 |]
 V:LH clef=bass
 [C,E,G,B,]8- | !pt![C,E,G,B,]8 | [C,_E,G,B,]8- | !pt![C,_E,G,B,]8 |]
