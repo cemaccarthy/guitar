@@ -10,7 +10,7 @@ Q:1/4=100
 K:C
 V:RH clef=treble
 c4 A2 F2 | B2 G2 E4 | z2 A2 F2 D2 | B,8 |
-c2 z A z F2 B- | !pt!B G2 E- !pt!E3 z | z2 (3:2:3A2 F2 D2 z B,- | !pt!B,8 |]
+c2 z A z F2 B- | !pt!B G2 E- !pt!E3 z | (3:2:3A2 F2 D2 z B,- !pt!B,2- | B,6 x2 |]
 V:LH clef=bass
 x8 | x8 | x8 | x8 |
 x8 | x8 | x8 | x8 |]
