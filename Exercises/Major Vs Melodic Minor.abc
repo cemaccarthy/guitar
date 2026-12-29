@@ -10,4 +10,4 @@ K:C
 V:RH clef=treble
 CF DG EA FB | Gc Ad Be c2 | x8 | x8 |]
 V:LH clef=bass
-[C,E,G,B,]8- | !pt![C,E,G,B,]8 | x8 | x8 |]
+[C,E,G,B,]8- | !pt![C,E,G,B,]8 | [C,_E,G,B,]8 | x8 |]
