@@ -10,10 +10,10 @@ Q:1/4=100
 %%swing on
 K:C
 V:RH clef=treble
-c4 A2 F2 | B2 G2 E4 | z2 A2 F2 D2 |
-B,8 | !accent!c2 z .A z .F2 !accent!B- | !pt!BG E- !pt!E3 z z |
-!accent!A3 .F .D2 z !marcato!B,- | !pt!B,8 | z6 C2 |]
+c4 A2 F2 | B2 G2 E4 | z2 A2 F2 D2 | B,8 |
+!accent!c2 z .A z .F2 !accent!B- | !pt!BG E- !pt!E3 z z | !accent!A3 .F .D2 z !marcato!B,- |
+!pt!B,8 | z6 C2 | F4 x4 |]
 V:LH clef=bass
-x8 | x8 | x8 |
+x8 | x8 | x8 | x8 |
 x8 | x8 | x8 |
 x8 | x8 | x8 |]
