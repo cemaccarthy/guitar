@@ -9,6 +9,6 @@ Q:1/4=100
 %%pickup 1/4
 K:C
 V:RH clef=treble
-_GG | (3:2:3D_B,D F3 F | (3:2:3_E z z x4 | x6 |]
+_GG | (3:2:3D_B,D F3 F | (3:2:3_ECE x4 | x6 |]
 V:LH clef=bass
 x2 | x6 | x6 | x6 |]
