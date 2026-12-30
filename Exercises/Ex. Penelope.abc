@@ -11,4 +11,4 @@ K:C
 V:RH clef=treble
 _GG | (3:2:3D_B,D F3 F & !pv2! _G,6 | (3:2:3_ECE F3 E | D/2_B,/2D/2_E/2 B,4 |]
 V:LH clef=bass
-z2 | _E,6 | x6 | x6 |]
+z2 | _E,,6 | x6 | x6 |]
