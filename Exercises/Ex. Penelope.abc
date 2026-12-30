@@ -10,7 +10,7 @@ Q:1/4=100
 K:C
 V:RH clef=treble
 _GG | (3:2:3D_B,D F3 F & !pv2! _G,6 | (3:2:3_ECE F3 E & !pv2! _A,6 |
-D/2_B,/2D/2_E/2 B,4- & !pv2! _G,6 | !pt!_B,4 x2 |]
+D/2_B,/2D/2_E/2 B,4- & !pv2! _G,6 | !pt![_F,_A,_B,]4 x2 |]
 V:LH clef=bass
 z2 | _E,,6 | _E,,6 |
 _E,,6 | _E,,6 |]
