@@ -35,6 +35,7 @@
   "Exercises/Chord Enhancement Examples.abc": -94,
   "Exercises/Combining Melody And Harmony.abc": -91,
   "Exercises/Descending line Cliche.abc": -20,
+  "Exercises/Diminished Harmony.abc": -108,
   "Exercises/Ex. Penelope.abc": -105,
   "Exercises/Extended Example Spread Voicings.abc": -99,
   "Exercises/Harmonizing NHTs Example.abc": -97,
@@ -235,6 +236,10 @@
   "Exercises/Descending line Cliche.abc": [
    1796296148,
    1796307021
+  ],
+  "Exercises/Diminished Harmony.abc": [
+   1798725336,
+   1798725336
   ],
   "Exercises/Ex. Penelope.abc": [
    1798607743,
