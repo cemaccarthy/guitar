@@ -10,6 +10,6 @@ Q:1/4=100
 %%pickup 3/4
 K:C
 V:RH clef=treble
-[Ece]2 x4 | x8 | x8 | x8 |]
+[Ece]2 [Aca]2 x2 | x8 | x8 | x8 |]
 V:LH clef=bass
 x6 | x8 | x8 | x8 |]
