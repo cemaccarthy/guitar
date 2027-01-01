@@ -11,7 +11,7 @@ Q:1/4=100
 K:F
 V:RH clef=treble
 z3/2 [A,FA]/2 | [A,DF]3 z/2 [CFA]/2 [DFG]3/2[CEB]/2 | [CFA]6 |
-d2 B3 A & !pv2! F4 E2 | [FA]4 z3/2 [G_dg]/2 |]
+d2 B3 A & !pv2! F4 E2 | [FA]4 z3/2 [G_dg]/2 | [G^cg]3 x3 |]
 V:LH clef=bass
 z3/2 D,,/2 | [D,,A,,D,]3 z/2 A,,/2 B,,3/2C,/2 | F,,6 |
-B,2 G,2 C2 & !pv2! B,,2 C,4 | [F,C]4 z3/2 E,,/2 |]
+B,2 G,2 C2 & !pv2! B,,2 C,4 | [F,C]4 z3/2 E,,/2 | x6 |]
