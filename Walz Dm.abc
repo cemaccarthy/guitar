@@ -13,8 +13,8 @@ K:F
 V:RH clef=treble
 (d2 | A2) z2 f2- | ^c2 z2 (e2 | A2) z2 (a2 |
 d2) z2 (b2 | ^c2) z2 (a2 | c2) z2 g2 | B2 _e2 A2 & !pv2! B2 G4 |
-[M:2/4] [^FA]4 :| [M:1/4] d2 | x2 |]
+[M:2/4] [^FA]4 :| [M:1/4] d2 | [M:3/4] x6 |]
 V:LH clef=bass
 z2 | D,,2 [F,A,D]2 z2 | E,,2 [G,B,^C]2 z2 | F,,2 [F,A,D]2 z2 |
 B,,2 [G,B,D]2 z2 | G,,2 [G,B,E]2 z2 | ^F,,2 [^F,A,_E]2 z2 | [G,B,D]2 A,,2 [A,_E]2 |
-[M:2/4] D,,2 [D,D]2 :| [M:1/4] z2 | x2 |]
+[M:2/4] D,,2 [D,D]2 :| [M:1/4] z2 | [M:3/4] x6 |]
