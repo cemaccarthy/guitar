@@ -96,6 +96,7 @@
   "Starry Starry Night (Vincent).abc": -18,
   "String Quartet No. 2.abc": -51,
   "Summertime.abc": -40,
+  "Symphony No. 4.abc": -112,
   "Test Piano.abc": -49,
   "Test2.abc": -5,
   "The Daemon Lover.abc": -41,
@@ -483,6 +484,10 @@
   "Summertime.abc": [
    1796587005,
    1796587005
+  ],
+  "Symphony No. 4.abc": [
+   1798851759,
+   1798851782
   ],
   "Test Piano.abc": [
    1796604476,
