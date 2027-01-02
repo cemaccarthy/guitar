@@ -11,5 +11,5 @@ C:Johannes Brahms
 C:arr. Christopher MacCarthy
 %%pickup 1/4
 K:G
-b2 | g4 z2 e2 & !pv2! E,B, GB z2 x2 | c'4 z2 a2 |
+b2 | g4 z2 e2 & !pv2! (!accent!E,B, GB) !accent!EG BE | c'4 z2 a2 & !pv2! z z x6 |
 f4 z2 ^d2 | b4 x4 |]
