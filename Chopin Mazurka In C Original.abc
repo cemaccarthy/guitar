@@ -8,8 +8,10 @@ Q:1/4=120
 %%score {RH | LH}
 K:C
 V:RH clef=treble
-z6 | z2 z4 | z4 z2 | z6 |
-(3:2:3ded !accent!G2 c3/2e/2 | (3:2:3ded !accent!G2 c3/2e/2 | a2 g3/2e/2 f3/2d/2 | c3/2e/2 g3/2b/2 d'3/2c'/2 |]
+z6 | z2 z4 | z4 z2 |
+z6 | (3:2:3ded !accent!G2 c3/2e/2 | (3:2:3ded !accent!G2 c3/2e/2 |
+a2 g3/2e/2 f3/2d/2 | c3/2e/2 g3/2b/2 d'3/2c'/2 | (3:2:3ded x4 |]
 V:LH clef=bass
-.[G,,G,]2 .[G,,G,]2 .[G,,G,]2 | .[G,,G,]2 .[G,,G,]2 .[G,,G,]2 | .[G,,G,]2 .[G,,G,]2 .[G,,G,]2 | .[G,,G,]2 .[G,,G,]2 .[G,,G,]2 |
-.[G,B,F]2 .[G,CE]2 !accent![G,CE]2 | .[G,B,F]2 .[G,CE]2 !accent![G,CE]2 | .[G,B,F]2 .[G,B,F]2 .[G,B,F]2 | .C,2 .[G,CE]2 .!accent![G,CE]2 |]
+.[G,,G,]2 .[G,,G,]2 .[G,,G,]2 | .[G,,G,]2 .[G,,G,]2 .[G,,G,]2 | .[G,,G,]2 .[G,,G,]2 .[G,,G,]2 |
+.[G,,G,]2 .[G,,G,]2 .[G,,G,]2 | .[G,B,F]2 .[G,CE]2 !accent![G,CE]2 | .[G,B,F]2 .[G,CE]2 !accent![G,CE]2 |
+.[G,B,F]2 .[G,B,F]2 .[G,B,F]2 | .C,2 .[G,CE]2 .!accent![G,CE]2 | x6 |]
